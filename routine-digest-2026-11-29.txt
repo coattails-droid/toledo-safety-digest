@@ -13,7 +13,7 @@ SUMMARY
 
 MEASLES (top priority)
 - Ohio statewide (ongoing)
-  - ODH dashboard (updated Nov 26): 400 cases in 30 of 88 counties; 358/28 on Nov 19 (dashboard date Nov 12-19 per Dispatch), 327/26 Nov 12, 310/25 Nov 5, 296/24 Oct 29. +42 in the latest week vs +31 the week before; 45 cases in all of 2025. Largest weekly increases in Ashland, Medina and Wayne; Coshocton and Monroe (Ohio) newly added (3 cases combined). Third Ohio outbreak of 2026 (declared Jul 30). Ages 15 months-20 years; most cases unvaccinated. Nationally CDC: 6,039 cases as of Nov 24 (CDC next updates Dec 4).
+  - ODH dashboard (updated Nov 26): 400 cases in 30 of 88 counties; 358/28 on Nov 19, 327/26 Nov 12, 310/25 Nov 5, 296/24 Oct 29. +42 in the latest week vs +31 the week before; 45 cases in all of 2025. Largest weekly increases in Ashland, Medina and Wayne; Coshocton and Monroe (Ohio) newly added (3 cases combined). Third Ohio outbreak of 2026 (declared Jul 30). Ages 15 months-20 years; most cases unvaccinated. Nationally CDC: 6,039 cases as of Nov 24 (CDC next updates Dec 4).
   - County counts (last full list, Nov 20): Geauga 65, Ashtabula 58, Wayne 54, Medina 28 (county health dept 40 as of Nov 25), Pike 26, Harrison 18, Trumbull 16, Tuscarawas 15, Holmes 14, Morrow 13. NW Ohio: Hancock 1, Ottawa 1, Wood 1, Paulding 1, Mercer 4 (ODH; county reports 11 since Oct 22), Van Wert 3. Lucas not listed. Monroe, Michigan: none found.
   - Caveat: figures are from news coverage of the ODH dashboard (WKRC, Columbus Dispatch, Cincinnati Exchange); I did not open the dashboard itself.
   - What to do: confirm MMR status (2 doses, about 97% protection); with fever, cough, red eyes or rash, call your provider before going in.
