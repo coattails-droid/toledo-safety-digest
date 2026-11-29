@@ -1,0 +1,109 @@
+Toledo Daily Digest + Emerging Tech Watch - Sunday, November 29, 2026
+(Routine edition, written ~7 a.m. Central. No digest-2026-11-29.txt or email file from the GitHub Actions workflow existed at write time.)
+
+SUMMARY
+- MEASLES (top priority): no new ODH dashboard update since Thu Nov 26 (400 cases, 30 of 88 counties, +42 in a week); next update expected Thu Dec 3. Nothing new for Lucas County. Paulding/Defiance exposure sites remain in their 21-day watch (ends Dec 2, 3 and 5).
+- WEATHER: rain this afternoon through tonight (0.5-1 in. NW Ohio, heavy at times), then a sharp cold front after midnight: NW gusts to 35 mph and rough Lake Erie (waves 5-8 ft, near 10 ft). NWS did not issue wind or gale headlines. IFR/LIFR fog-like low ceilings and visibility possible tonight.
+- East Toledo shooting (updated): Anthony Macklin, 31, has been named; no arrest announced. Crime Stoppers 419-255-1111.
+- Southwyck Landing chemical odor (Foxbourne Rd): no cause found in news since Nov 25.
+- Recalls: nothing new since the Nov 27 FDA postings (PRE-FORMANCE BLACK DMAA; Abdallah Candies fudge walnut lot 0BE1; OC Raw chicken hearts; Laub's hay cubes). Dried herring/croaker botulism recall (sold in Ohio Asian groceries) got new coverage Nov 28.
+- City: Toledo voters rejected a tax proposal (Nov 29 WTOL Leading Edge, mayor discussing next steps); refuse/recycling fee proposal to $21.50/month Apr 1 may get a December hearing.
+- No AMBER Alert or new endangered-missing alert found for Toledo/Lucas/Wood/NW Ohio/Monroe MI.
+- Full details: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-11-29.txt
+
+MEASLES (top priority)
+- Ohio statewide (ongoing)
+  - ODH dashboard (updated Nov 26): 400 cases in 30 of 88 counties; 358/28 on Nov 19 (dashboard date Nov 12-19 per Dispatch), 327/26 Nov 12, 310/25 Nov 5, 296/24 Oct 29. +42 in the latest week vs +31 the week before; 45 cases in all of 2025. Largest weekly increases in Ashland, Medina and Wayne; Coshocton and Monroe (Ohio) newly added (3 cases combined). Third Ohio outbreak of 2026 (declared Jul 30). Ages 15 months-20 years; most cases unvaccinated. Nationally CDC: 6,039 cases as of Nov 24 (CDC next updates Dec 4).
+  - County counts (last full list, Nov 20): Geauga 65, Ashtabula 58, Wayne 54, Medina 28 (county health dept 40 as of Nov 25), Pike 26, Harrison 18, Trumbull 16, Tuscarawas 15, Holmes 14, Morrow 13. NW Ohio: Hancock 1, Ottawa 1, Wood 1, Paulding 1, Mercer 4 (ODH; county reports 11 since Oct 22), Van Wert 3. Lucas not listed. Monroe, Michigan: none found.
+  - Caveat: figures are from news coverage of the ODH dashboard (WKRC, Columbus Dispatch, Cincinnati Exchange); I did not open the dashboard itself.
+  - What to do: confirm MMR status (2 doses, about 97% protection); with fever, cough, red eyes or rash, call your provider before going in.
+  - Sources: https://thecincinnatiexchange.com/ohio-measles-outbreak-42-new-cases-2026/ ; https://www.dispatch.com/story/news/2026/11/27/ohio-measles-outbreak-2026-total-cases-counties/92978271007/
+- Mercer County (ongoing)
+  - Mercer County Health District: 11 cases in residents since Oct 22 (Nov 23 release); limited households, no exposure-site list. 419-586-3251. Source: https://mchdohio.org/11-measles-cases-11-23-26/
+- Paulding and Defiance exposure sites (ongoing; Paulding County Health Dept)
+  - Dr. Timothy Hogan's Office, Paulding, Nov 11, 4:15-7:15 p.m. - watch ends Dec 2
+  - Defiance Walmart Pharmacy, Nov 11, 5:30-8:00 p.m. - watch ends Dec 2
+  - Paulding County Hospital X-Ray/Laboratory, Nov 12, 12:00-3:00 p.m. - watch ends Dec 3
+  - Paulding County Hospital ER and X-Ray, Nov 12, 4:30-9:15 p.m. - watch ends Dec 3
+  - Rusty's Relics, Oakwood, Nov 14, 9:00-10:00 a.m. - watch ends Dec 5
+  - Watch end dates are my calculation (exposure date + 21 days). If you were there call Paulding County Health Dept 419-399-3921; with fever or rash call ahead before going to a clinic/ER.
+  - Source: https://www.progressnewspaper.org/2026/11/17/news/h1-paulding-county-measles-case-with-multiple-exposures-h1/
+- U.S. (ongoing): elimination status lost Nov 17 (PAHO).
+- NE Ohio Geauga/Lake exposure sites (ongoing, ending): Nov 2-7 exposures; 21-day symptom watch ended about Nov 28 (my calculation).
+
+NEEDS ATTENTION
+- Weather and marine: cold front tonight (new)
+  - Rain this afternoon/evening, 0.5-1 in. in NW Ohio; NW gusts to 35 mph after midnight; Monday highs lower 40s, gusts to 30 mph in the morning, a few wet flakes possible with lake-effect Monday. Lake Erie open waters: NW winds to 30 kt, waves 5-8 ft, occasionally ~10 ft overnight into Monday; NWS Cleveland says a brief period of gale-force gusts is likely but chose not to issue a Gale Warning. Secure loose outdoor items; allow extra time Monday morning.
+  - Sources: https://www.13abc.com/2026/11/29/widespread-showers-finish-weekend-annies-first-alert-forecast-nov-29-2026/ ; https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kcle.afd.cle.txt
+- East Toledo fatal shooting (updated)
+  - Anthony Macklin, 31, shot Fri ~3:15 p.m. near Oak and Hathaway Sts; found in a car with a gunshot wound; died of his injuries (Toledo police, Nov 28). A person was detained at the scene; police have not announced charges or said whether that person is connected.
+  - What to do: tips to Crime Stoppers 419-255-1111 (anonymous).
+  - Sources: https://www.13abc.com/authors/WTVG-staff/ ; https://419tol.com/
+- Southwyck Landing chemical odor (ongoing, hazmat)
+  - 2233 Foxbourne Rd, south Toledo. One building evacuated ~9:15 p.m. Wed Nov 25; hazmat responded; several residents coughing; no injuries; substance and source not identified. No later update found today.
+  - What to do: if you live there with symptoms, seek care; ask management/Toledo Fire and Rescue for the all-clear.
+- Recalls that may affect your household
+  - Abdallah Candies Plain Chocolate Fudge (new, FDA Nov 27): undeclared walnut. One lot: 8 oz tub item 0635, UPC 766684006355, lot 0BE1, best by 05/22/2027; shipped 11/20-11/25 to AZ, CA, CO, CT, FL, KS, MI, MN, MO, ND, NH, NY, OK, TX, WY (Ohio not listed). Walnut allergy: do not eat; 800-348-7328.
+  - PRE-FORMANCE BLACK Extreme Preworkout, United Nutra (ongoing, FDA Nov 27): all lots recalled for undeclared DMAA (raises blood pressure, cardiovascular risk). Sold nationwide via AdvancedSupps.com. Stop using.
+  - Prime Food Processing dried herring and dried croaker (ongoing, FDA Nov 23): botulism risk (not gutted); 7 oz packages, expiry 2027; sold in Asian grocery stores in 31 states including Ohio. Lots: croaker AF1340 lot 24302, AF1420 lot 23215; herring AF4110 lot 25180. Return for refund; 718-963-2323. Botulism symptoms (double vision, trouble swallowing/breathing): seek care at once.
+  - Zenara 4-in-1 plug-in CO/natural gas detectors (ongoing, CPSC; 210,410 units): may fail to alert; use another working CO alarm and follow the CPSC remedy.
+  - Tandem Mobi insulin pumps (ongoing, FDA Class I Nov 25): false occlusion alarms can suspend insulin; 877-801-6901.
+  - HMDB / HOMEAL / YiHe-US Easymake adult portable bed rails (ongoing, CPSC Nov 25): entrapment/asphyxiation hazard; stop using.
+- Washington Township water (ongoing)
+  - Shoreland/Summit boil advisory lifted Nov 24; separate 5441 Patriot advisory (~16 residences): no lift notice found. Lucas County Sanitary Engineer 419-213-2926.
+- Roads/bridges (ongoing): jackknifed semi at I-75/Anthony Wayne Trail ramp recovered Thanksgiving; Craig Memorial and MLK bridges close often (Maumee dredging); OHGO not checked directly.
+
+WORTH KNOWING (Toledo)
+- City finances (new): Toledo voters rejected a tax proposal; mayor on WTOL Leading Edge today about next steps. Refuse/recycling fee proposal ($21.50/month from Apr 1) may get a December council hearing. Dec 1 council meeting includes a $54K autonomous mower pilot and a $50K settlement with a fired firefighter. Sources: https://www.wtol.com/video/news/local/leading-edge/leading-edge-toledo-mayor-on-voters-rejection-of-tax-proposal-whats-comes-next-nov-29-2026/512-d6973ac9-fb51-4fb3-8188-80812b2f95d7 ; https://www.13abc.com/2026/11/25/toledo-administration-proposes-earlier-refuse-fee-increase-continue-curbside-recycling/
+- Mayor witnessed domestic violence incident (new): warrants issued for a man after the mayor saw a woman being chased near Ottawa Park (Wed). Source: https://www.13abc.com/authors/WTVG-staff/
+- Second leaf pickup (ongoing): week of Nov 30 in ZIPs 43606, 43613, 43614, 43615, 43623 only; rake to the curb, keep cars off the street. Drop-off sites free through Jan 8: Bowman Park, Detwiler Park, Ravine Park I, Woodsdale Park. Source: https://lakeerieinquiry.org/local-and-metro/2026-11-28
+- Lead-safe rental deadline (ongoing): landlords of pre-1978 1-4 unit rentals in 12 more census tracts must certify by Dec 31; city grant line 419-245-1400.
+- HUD homelessness funding (ongoing): some Lucas County programs could end in early 2027 without a funding decision.
+- Short-term rental regulation push (new): two councilmen cite an unsolved West Toledo homicide (Blade, Nov 28).
+- Events: Walleye vs Komets 5:15 p.m. Huntington Center; Rockets earned a MAC Championship berth (Detroit).
+- DUI patrols continued through the holiday weekend (Wood County Nov 25-29); no OVI checkpoint found for Lucas/Wood. No protest announcements found for the next 7 days.
+- Ongoing, no new details found: MC Tank Terminal Oct 20-22 release (EPA air monitoring ended Nov 23; town hall/testing and lawsuits continue), CSX Oct 24 North Toledo derailment (no spill reported), Allen Township data center vote, Toledo budget/layoff notices.
+
+RECALL CATEGORY CHECKLIST (Nov 27-29)
+- Food/beverage: Abdallah Candies fudge (walnut, lot 0BE1). Ongoing: Prime Food Processing dried herring/croaker (botulism), Ethel's Baking Pecan Dandy Dessert Bars, Brett Anthony Foods buns/BBQ pork (FSIS).
+- Meds/supplements: PRE-FORMANCE BLACK (DMAA); Tandem Mobi pumps; FDA Nov 24 postings: Par Health injectables (particulate), GSMS Ibuprofen 800 mg (aluminum particulate), Green Lumber "Natural Fuel For Men" (undeclared tadalafil analog); Breckenridge propranolol ER 60 mg (metal, Nov 20).
+- Pet/animal: OC Raw Freeze Dried Chicken Hearts (Salmonella; CA, MD, NM, WA only); Laub's hay cubes (botulinum; western states) - not Ohio-distributed.
+- Children's products (ongoing, CPSC): Justforjoyful farm-animal refrigerator magnets (lead/phthalates); YATORP youth ATVs (crash hazard).
+- Car seats/strollers: nothing new found.
+- Electronics battery/fire: nothing new found.
+- Household/safety: Zenara detectors; adult portable bed rails; VerticalBase hangboard doorway mounts (fall hazard).
+- Clothing: nothing new found.
+- Sources: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts ; https://www.cpsc.gov/Recalls ; https://foodrecalldigest.com/
+- Not verified: Ohio Dept of Agriculture, USDA FSIS directly, retailer notices.
+
+TOYOTA / LEXUS RECALLS
+- NHTSA 26V748 (ongoing): 314,029 vehicles with Takata front-passenger inflators; free fix; VIN check nhtsa.gov/recalls.
+- 26V750 (ongoing): 62,490 2022-2026 Tundras, camshaft may crack.
+- No newer Toyota/Lexus notice found (NHTSA not directly checked).
+
+EMERGING TECH WATCH
+- Geoengineering (quiet, no deployment; research/governance only)
+  - Univ. of Amsterdam-led Perspective (Earth System Governance, Nov 24): international-law precaution implies non-use, no outdoor SRM experiments or deployment, after COP31 in Antalya closed without a main decision.
+  - Middle Path Initiative (SRM360, Nov 6): civil-society coalition backing public research with deployment restraint.
+  - ARIA-funded UK outdoor experiments (Arctic ice thickening in Nunavut; drone tests for stratospheric aerosol materials without release); White House congressionally mandated SRM research report (research, not deployment).
+  - Sources: https://seven.uva.nl/en/news/2026/precaution-means-non-use-international-law-points-away-from-solar-geoengineering-researchers-find ; https://srm360.org/news-article/middle-path-initiative-aims-to-widen-the-field-in-srm-research/ ; https://www.chemistryworld.com/features/solar-geoengineering-blocking-sunlight-to-help-dial-down-global-temperatures/4024478.article
+  - Cloud seeding/weather modification laws: nothing new found today.
+- Smart dust (quiet): no product or privacy-law news found.
+- 6G (quiet): 3GPP integrated sensing and communication work continues; Rel-21 remains the first normative 6G release. Source: https://3gpp-explorer.com/articles/ran1-127-calgary-6g-radio-outcomes/
+
+MISSING PERSONS AND CHILDREN
+- No active AMBER Alert in Ohio. No new endangered-missing alert found for Toledo/Lucas/Wood/NW Ohio/Monroe MI.
+- Long-standing, not new: Tristyn Asher, 17, Toledo, NCMEC missing since Oct 8 (Toledo police or NCMEC 1-800-843-5678).
+- Ohio AG poster list (not active alerts): Londyn Warren, 12, Toledo PD 419-245-3246; Brian Bailey, 16, Lucas County Sheriff 419-213-4975.
+- Source: https://www.ohioattorneygeneral.gov/law-enforcement/local-law-enforcement/ohio-missing-persons/missing-children
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no new spill, overflow or fish kill found; dredging continues. Swan Creek advisory not re-verified.
+- Lake Erie: algal bloom season over; no beach notice found; rough water tonight/Monday (see Needs attention).
+- Air: no ozone action day or plume found; AirNow not checked. Mold: no count published/found.
+- Fog: no Dense Fog Advisory. Low ceilings (IFR, possibly LIFR) with rain tonight at Toledo Express, improving after ~4 a.m. Monday (NWS Cleveland aviation discussion); Monday low ceilings may linger.
+- Rail, gas leaks, Toledo city drinking water and crops, invasive species, kids/poison control, lawsuits (no new filing found): nothing new found.
+- Not directly verified today: OHGO, NOAA HAB bulletin, NHTSA pages, USDA FSIS, ODH dashboard, AirNow.
+
+SKY (last)
+- Today: cloudy, rain by afternoon, high upper 40s; tonight rain, low mid 30s, gusty NW wind after midnight. Monday partly sunny, high lower 40s, low upper 20s Monday night; 50s by midweek. Clouds will hide the sky tonight; geomagnetic activity and meteor/planet events not checked.
