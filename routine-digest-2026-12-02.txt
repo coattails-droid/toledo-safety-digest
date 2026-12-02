@@ -1,0 +1,76 @@
+Toledo Daily Digest + Emerging Tech Watch - Wednesday, December 2, 2026
+(Routine edition, written ~7:45 a.m. ET.)
+
+SUMMARY
+- Action today: one NEW measles case in Defiance County (NW Ohio) with four exposure sites Nov 20-24; Ohio is at 400 cases. Otherwise no new boil orders, shelter-in-place orders, gas/rail incidents or Amber/endangered alerts found. Minor: morning fog at Toledo Express lifting after sunrise.
+
+MEASLES (top priority; active)
+- Defiance County case (new, Dec 2)
+  - A Four County Career Center (near Archbold) high school student tested positive; Defiance County Health Department is identifying exposed people (Williams County also named in reports).
+  - Exposure sites as listed: Nov 20, C&H Bowling Lanes, Defiance, 3:30-7:30 p.m. (watch ends Dec 11); Nov 21, C&H Bowling Lanes, Defiance, 10 a.m.-2 p.m. (watch ends Dec 12); Nov 23, Bryan Lanes, Bryan, 3-9 p.m. (watch ends Dec 14); Nov 24, Dr. Timothy Hogan's Office, Oakwood, 9 a.m.-12:30 p.m. (watch ends Dec 15). Watch end = 21 days after exposure (my calculation).
+  - What to do: if you were there, check MMR status, watch for fever, cough, rash; call your provider BEFORE visiting so they can isolate you; use the health department's exposure survey.
+  - Source: https://www.13abc.com/2026/12/02/measles-case-confirmed-defiance-county/ ; https://www.wtol.com/article/news/health/measles-case-confirmed-defiance-county/512-076f6734-1dff-4577-a627-4ed8ba247fcf
+- Ohio statewide (updated)
+  - 400 cases in 30 of 88 counties per ODH (dashboard update Nov 26): 78 in November, 42 in the latest week (45 in all of 2025). The Defiance case is probably not yet in that count. US: 6,039 confirmed as of Nov 24.
+  - Source: https://todayinspringfield.com/news/2026-12-01/ohio-measles ; https://thecincinnatiexchange.com/ohio-measles-outbreak-42-new-cases-2026/
+- Lucas County (ongoing, background): the Sept 13 Toledo Amtrak station exposure (train 41, ~11:40 p.m.) watch ended in early October; no open Lucas County sites found today.
+  - Source: https://lucascountyhealth.com/health-department-investigating-confirmed-measles-case-in-lucas-county/
+
+NEEDS ATTENTION
+- 404 Walbridge Ave, South Toledo, fuel dumping report (new, developing)
+  - 6:06 a.m.: caller reported two people pouring fuel on the ground in a parking lot near Maumee and Cortland; police and Toledo Fire responded; firefighters reported no active fire; police still investigating. I found no evacuation or hazmat declaration.
+  - What to do: avoid the area; if you smell fuel call 911.
+  - Source: https://citizen.com/-P7qR1ft_DRD0pvYxn5Z (unofficial scanner-based feed; not yet confirmed by city)
+- MC Tank Transport chemical release, North Toledo (ongoing)
+  - Glycidyl methacrylate release Oct 20 at 1266 Progress Ave; city says employee error; EPA air monitoring ended Nov 23 with no detections above screening levels; residents still report symptoms; 9+ lawsuits; town hall Nov 25.
+  - What to do: seek medical care for symptoms; follow Toledo Fire/EMA updates.
+  - Source: https://apnews.com/article/toledo-chemical-release-ohio-hazmat-bdb36e0f9153a1a4450f73ae2321cdc7 ; https://newsforce247.com/epa-has-stopped-monitoring-the-mc-tank-leak-site-but-north-toledos-questions-have-not/
+
+WORTH KNOWING (TOLEDO)
+- E. Broadway TPS building fire (ongoing, Dec 1)
+  - Vacant Toledo Public Schools storage building, 1700 block E. Broadway near Oakdale; quickly extinguished; no injuries; cause under investigation.
+  - Source: https://www.13abc.com/2026/12/01/fire-building-broadway-oakdale/
+- Toledo Blade (new)
+  - Ideastream reports the Toledo Blade could close this month; relevant to local-news coverage of this digest's sources.
+  - Source: https://www.ideastream.org/show/sound-of-ideas/2026-12-01/the-toledo-blade-could-close-this-month-what-does-it-mean-for-the-future-of-local-news
+- Holiday-weekend OVI results and enforcement (updated)
+  - 300+ impaired-driving arrests and 12 crash deaths in Ohio over Thanksgiving weekend; Toledo has a $55,535.77 city traffic-enforcement grant. No new OVI checkpoint announced for the next 7 days that I could find.
+  - Source: https://www.13abc.com/2026/12/01/300-impaired-driving-arrests-12-crash-deaths-ohio-over-thanksgiving-weekend/
+- Recalls (details; full list in repo file)
+  - Medline electric beds and accessories (FDA Class I, Dec 1): fire, entrapment, asphyxiation risk. Source: https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories
+  - B. Braun Streamline Bloodline Sets for Dialog+ hemodialysis (FDA Class I, Dec 1): connector may detach/leak. Source: https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts
+  - Dechra Tzed (tiletamine/zolazepam) vet injection, 18 lots (FDA Dec 1): particulate matter; veterinary use. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+  - CPSC Nov 25 (latest): Zenara/Steadfast Haven CO/natural gas detectors (may fail to alert; use another working alarm), YATORP youth ATVs, portable bed rails (entrapment), Zero off-road motorcycles (cruise control). No CPSC items dated December yet. Source: https://www.cpsc.gov/Recalls
+  - Carried (ongoing): Abdallah Candies fudge (walnut), Prime Food herring/croaker (botulism, Ohio included), PRE-FORMANCE preworkout (DMAA), Tandem Mobi pumps, Wise Wife cinnamon (lead), OsteoDenx. Lots and UPCs are in the repo file.
+- Toyota/Lexus (updated)
+  - Lexus NX 2022-2024 (NHTSA 26V687): about 68,356 vehicles; instrument display may not show oil-pressure, coolant-temperature or charge warnings; free combination-meter software update; owner letters scheduled Dec 7, 2026. Check VIN at nhtsa.gov/recalls or toyota.com/recall. Source: https://pressroom.toyota.com/toyota-recalls-certain-my2022-2024-lexus-nx-vehicles/
+  - Tundra camshaft (about 62,000, ongoing; letters by mid-Jan 2027) and Lexus/Takata passenger airbag (about 314,000, ongoing). Source: https://pressroom.toyota.com/
+- Missing persons: no active AMBER or Endangered Missing Adult/Child alert for Lucas, Wood or Monroe found (Ohio AG; Lucas County alert center). (ongoing) Long-standing: Brian Bailey, 16, missing from Oregon, Ohio since 11/6/2025; Lucas County Sheriff (419) 213-4975. Source: https://ohioattorneygeneral.gov/Law-Enforcement/Local-Law-Enforcement/Ohio-Missing-Persons/Missing-Children
+- Roadwork (ongoing)
+  - Ohio Turnpike keeps two lanes each way at the Maumee River through winter. Walbridge Rd (Lake Twp) closed about 3 weeks from ~Nov 30 for water-line work. Live feeds show no I-75 lane restrictions in Toledo Dec 1-2; check OHGO.
+  - Source: https://www.toledoblade.com/local/2026/11/08/road-warrior-turnpike-remain-2-lanes-each-way-maumee-river-winter/stories/20261108083 ; https://ohgo.com/toledo
+- Lawsuits (ongoing): Naviance/PowerSchool $17.25M settlement approved Aug 19; claim deadline (July 27) passed; payment date not announced. Source: https://www.powerschoolnaviancesettlement.com/
+- Invasive species (ongoing): spotted lanternfly is in every Ohio county under a statewide quarantine (since Feb 17, 2026); scrape egg masses into soapy water or alcohol. Source: https://agri.ohio.gov/divisions/plant-health/invasive-pests/invasive-insects/slf
+- Protests and demonstrations: none announced.
+
+EMERGING TECH WATCH
+- Geoengineering (updated)
+  - Nature Climate Change study: stratospheric aerosols may suit offsetting short-lived methane warming; cost analysis only, no field test. Governance stalled by sovereignty and rivalry; EU researchers urge precaution and a deployment moratorium. No local spraying or Ohio action found.
+  - Source: https://www.nature.com/articles/s41558-026-02822-7 ; https://aria.org.uk/insights/2026/who-decides-putting-climate-cooling-governance-into-practice
+- 6G cellular (updated)
+  - Operators split over Multi-RAT Spectrum Sharing as the 5G-to-6G path; 3GPP RAN#114 meets Dec 7-10. Europe launched the 29-member SOVEREIGN 6G test project. Integrated sensing is moving to trials (KT/Nokia drone detection over 5G), which raises privacy questions. Research stage; no Toledo deployment.
+  - Source: https://the-mobile-network.com/2026/12/impending-migration-impasse-threatens-operator-options-for-6g-deployment/ ; https://www.fiercesensors.com/ai/cellular-networks-could-become-worlds-biggest-sensor-system
+- Smart dust: quiet. Only air-quality-sensor product news (Clarity PM10 module, Sigicom AQM10); nothing on true micro-sensor swarms or surveillance today.
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no spill, overflow or fish-kill notice. Port seeking bids (due Dec 17) to dredge ~124,000 cubic yards of polluted sediment; Toledo Harbor dredging continues. Source: https://lakeerieinquiry.org/infrastructure/2026-11-23-port-seeks-bids-dredge-polluted-mud-maumee
+- Lake Erie: 2026 bloom season ended with NOAA severity 3.4 (moderate); no new advisories. Source: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/
+- Air: AQI about 57-62 (Moderate), PM2.5 main pollutant; Ohio EPA stations ~58. No smoke, ozone or flaring notices; no mold count published. Source: https://epa.ohio.gov/static/Public/DAPC/AirNow/OhioAQIreport.HTM
+- Fog: fog/mist at Toledo Express early today; NWS Cleveland expects it to lift soon after sunrise; partly cloudy, high lower 50s; no Dense Fog Advisory. No fuel-dumping plume concern beyond the Walbridge report. Source: https://forecast.weather.gov/MapClick.php?zoneid=OHZ008
+- Water: Washington Twp boil advisory lifted Nov 24 (a separate 5441 Patriot advisory had no lift notice earlier); no new city boil advisories. Water mains/sewers, gas leaks (last: 3016 Daleford Dr Nov 17), rail, kids/poison control, clothing recalls, car seats/strollers: nothing new found.
+- Smart dust (see above).
+
+SKY
+- Dec 13-14: Geminids peak (best night Sun Dec 13 into Mon Dec 14, ~11:50 p.m.-6:50 a.m.; moon ~22% and sets 9:20 p.m., so dark; radiant highest 2-3 a.m.). Naked eye. Nothing notable in the next 7 days. Source: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
+
+FULL DETAILS: this file is the full routine edition; the workflow's separate edition is digest-2026-12-02.txt.
