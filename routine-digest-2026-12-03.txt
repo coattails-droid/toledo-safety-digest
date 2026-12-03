@@ -1,0 +1,86 @@
+Toledo Daily Digest + Emerging Tech Watch - Thursday, December 3, 2026
+(Routine edition, written ~7:55 a.m. ET.)
+
+SUMMARY
+- Action today: NEW oil-spill story in north Toledo: EPA named TARTA as the source of oil in the Ottawa River (Phillips Ave Bridge); about 6,000 gallons of oil/water removed, five boom sites, dead fish found at the outfall. Also: measles Defiance County exposure sites remain open (watch through Dec 11-15), a new Endangered Missing Adult alert in Bowling Green (Wood County), and a new USDA recall. No new boil orders, shelter-in-place orders, gas/rail incidents or fog advisory found.
+
+MEASLES (top priority; active)
+- Defiance County case (ongoing, first reported Dec 2)
+  - A Four County Career Center (near Archbold) high-school-aged student, also enrolled in Defiance City Schools, tested positive. Defiance County Health Department is working with the school, Four County and ODH to notify exposed people; exposures reach Defiance, Williams and Paulding counties.
+  - Exposure sites: Nov 20, C&H Bowling Lanes, Defiance, 3:30-7:30 p.m. (watch ends Dec 11); Nov 21, C&H Bowling Lanes, Defiance, 10 a.m.-2 p.m. (watch ends Dec 12); Nov 23, Bryan Lanes, Bryan, 3-9 p.m. (watch ends Dec 14); Nov 24, Dr. Timothy Hogan's Office, Oakwood, 9 a.m.-12:30 p.m. (watch ends Dec 15). Watch end = 21 days after exposure (my calculation).
+  - What to do: if you were there, check MMR status (2 doses are 97% effective); watch for fever, cough, rash; stay home and call your provider BEFORE visiting; use the health department's exposure survey.
+  - Source: https://www.northwestsignal.net/news/article_e6fd7475-8a20-4a9e-b2d5-1802bbd0e013.html ; https://www.13abc.com/2026/12/02/measles-case-confirmed-defiance-county/ ; https://www.cincinnati.com/story/news/health/2026/12/02/ohio-measles-outbreak-schools-bowling-alleys-3-counties/93050128007/
+- Ohio statewide (ongoing)
+  - 400 cases in 30 of 88 counties per ODH (latest dashboard update Nov 26; 45 in all of 2025). Ohio is in its third outbreak of 2026; Paulding County (5 sites, Paulding and Defiance counties) and Geauga/Lake counties also have recent cases. No newer ODH update found today.
+  - Source: https://www.cincinnati.com/story/news/health/2026/12/02/ohio-measles-outbreak-schools-bowling-alleys-3-counties/93050128007/
+- Lucas County (background): no open Lucas County exposure sites found today (Sept 13 Amtrak station watch ended in early October). Source: https://lucascountyhealth.com/health-department-investigating-confirmed-measles-case-in-lucas-county/
+
+NEEDS ATTENTION
+- Ottawa River oil spill, north Toledo (new, developing)
+  - EPA determined Dec 2 that the Toledo Area Regional Transit Authority (TARTA) is the source of the oil near the Phillips Ave Bridge; EPA is working with the agency to stop it. First noticed Nov 27-28 (oiled duck, sheen, gas-like odor). About 6,000 gallons of oil/water mix collected by vacuum truck; five containment-boom sites; some river sections reachable only by boat. Dead fish were reported at the outfall; ODNR says no major wildlife impacts so far. City says no identifiable drinking-water or wastewater impacts. How the oil got into the storm sewer has not been made public; TARTA says it is cooperating. The Ottawa River drains toward North Maumee Bay; no reports of oil reaching Lake Erie.
+  - What to do: avoid the river bank near Phillips Ave; report new sheen or oiled wildlife to the city; follow city/EPA updates.
+  - Source: https://toledo.oh.gov/news/2026/12/02/ottawa-river-epa-response-updates ; https://www.wtol.com/article/tech/science/environment/us-epa-identifies-tarta-as-source-of-ottawa-river-oil-contamination-toledo-ohio/512-27489781-185d-4557-92e4-b69891b077ad
+- Endangered Missing Adult Alert, Bowling Green (new, Dec 2)
+  - William Spencer, 75, has dementia; last seen walking away from his Greystone Drive home Nov 29. Bowling Green Police (419) 352-2571 or 911.
+  - Source: https://www.ohioattorneygeneral.gov/CMSWebParts/AGWebParts/MissingAdults/PosterLoad.aspx?id=31065
+- MC Tank Transport chemical release, North Toledo (ongoing)
+  - Glycidyl methacrylate release Oct 20 at 1266 Progress Ave; EPA air monitoring ended Nov 23 with no detections above screening levels; residents still report symptoms; 9+ lawsuits. Nothing new found today.
+  - What to do: seek medical care for symptoms; follow Toledo Fire/EMA updates.
+  - Source: https://apnews.com/article/toledo-chemical-release-ohio-hazmat-bdb36e0f9153a1a4450f73ae2321cdc7
+- 404 Walbridge Ave, South Toledo fuel report (ongoing, no update)
+  - Dec 2, 6:06 a.m. scanner-based report of two people pouring fuel in a parking lot; firefighters found no active fire; police were still investigating. No follow-up, evacuation or hazmat declaration found. Unofficial source.
+  - Source: https://citizen.com/-P7qR1ft_DRD0pvYxn5Z
+
+WORTH KNOWING (TOLEDO)
+- Swan Creek vehicle rescue, downtown (new, Dec 3)
+  - About 5:20 a.m., 100 block of S. Summit St near Owens St: vehicle found in the creek; divers found no one in the initial search and the vehicle was pulled out; cause not released.
+  - Source: https://www.wtol.com/article/news/local/crews-search-swan-creek-after-vehicle-pulled-from-the-water/512-cf0593d8-d1d1-4949-a83c-7760b27eea79 ; https://www.13abc.com/2026/12/03/divers-searching-vehicle-found-swan-creek-downtown-toledo/
+- Toledo Blade (ongoing)
+  - The Blade filed a WARN notice (Oct 23) to cease publication Dec 31 with 116 layoffs; the company says it is pursuing severance and a possible sale. Relevant to local-news sources for this digest.
+  - Source: https://www.wtol.com/article/news/local/the-blade-files-warn-notice-plans-dec-31-closure-affecting-116-employees/512-a5663edc-053e-48ca-81b3-34d8939c387d
+- City and county items (new)
+  - Toledo trash fee rises Apr 1 (homestead $12/month, non-homestead $21.50; council 9-2). Lucas County Sheriff: $8.1M cut closes three of six jail floors, 170 jobs. Lucas County recount for Ohio House District 44 continues today after 2,567 uncounted early ballots. PUCO public hearing on Toledo Edison rate request Thu Dec 17, 6 p.m., 640 Jackson St.
+  - Source: https://dailytoledo.com/local-news/editions/12-03-2026 ; https://www.toledobuzz.com/2026/12/03/toledobuzz-midnight-briefing-tarta-named-in-the-oil-spill-2567-ballots-flip-a-race-and-elle-fanning-says-forever/
+- E. Broadway TPS building fire (Dec 1, resolved): vacant storage building, no injuries, cause under investigation. Source: https://www.13abc.com/2026/12/01/fire-building-broadway-oakdale/
+- OVI (updated): no new OVI checkpoint announced for Lucas or Wood counties in the next 7 days that I could find (last Lucas checkpoint Nov 13, 1470 S. McCord Rd). Ohio holiday-season impaired-driving patrols are under way. Source: https://statepatrol.ohio.gov/media/all-news/patrol-focuses-on-removing-impaired-drivers-from-ohio-roadways-during-holiday-season
+- Recalls (details; full list in repo file)
+  - USDA FSIS Dec 2 (new, Class I): Century Packing Corp (Puerto Rico) chicken Vienna sausage, about 184,175 lb, BRUSHY CREEK / AMERICAN VALLEY / AMERICAN GARDEN 5 oz, est. P-7375; ineligible chicken powder from China; distributed to Maryland retail and Missouri/Texas correctional institutions, so no Ohio distribution listed; no illnesses. Source: https://content.govdelivery.com/accounts/USFSIS/bulletins/434ea26
+  - FDA outbreak (new, Dec 2): E. coli O145:H28, 35 cases, FDA traceback started, no food, product or recall identified yet. Source: https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+  - FDA device recall posted Dec 2: Beaver MiniBlade ophthalmic blades (Class 2; possible open seal, sterility); medical use. Source: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223443
+  - Carried from Dec 1-2 (ongoing): Medline electric beds (Class I), B. Braun Dialog+ bloodline sets (Class I), Dechra Tzed vet injection. Source: https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts
+  - Carried (ongoing): Abdallah Candies chocolate fudge (undeclared walnut; UPC 766684006355, lot 0BE1, best by 05/22/2027; not distributed to Ohio per list), Prime Food dried croaker (botulism; item AF1420 lot 24215 distributed to Ohio), PRE-FORMANCE preworkout (DMAA), Tandem Mobi pumps, Wise Wife cinnamon (lead), OsteoDenx. Source: https://producesafety.osu.edu/aggregator/sources/1
+  - CPSC: no new December items found; Nov 25 batch (CO/gas detectors, youth ATVs, bed rails, Zero motorcycles) still the latest I confirmed. Source: https://www.cpsc.gov/Recalls
+- Toyota/Lexus (ongoing)
+  - Sienna Hybrid 2022-2026 (NHTSA 26V690): 228,367 vehicles; second-row seat back may not stay locked in a crash; free SRS software update (seat-back replacement on MaaS vans); owner letters Dec 7-21. Source: https://oemdtc.com/recall/26V690000/
+  - Lexus NX 2022-2024 (26V687): 68,356 vehicles; display may not show oil-pressure, coolant or charge warnings; free software update; letters Dec 7. Source: https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V687-4904.pdf
+  - Tundra camshaft (26V750, 62,490; letters from Dec 28) and Takata passenger airbag inflators (26V748, 314,029 Toyota/Lexus; letters from Dec 28). Check VIN at nhtsa.gov/recalls or toyota.com/recall. Source: https://news.dealershipguy.com/p/car-dealership-guy-automaker-recall-tracker
+- Missing persons: besides the Bowling Green alert above, no AMBER or Endangered alert found for Lucas or Monroe counties. (ongoing) Long-standing: Brian Bailey, 16, missing from Oregon, Ohio since 11/6/2025; Lucas County Sheriff (419) 213-4975. Source: https://www.ohioattorneygeneral.gov/Law-Enforcement/Local-Law-Enforcement/Ohio-Missing-Persons/Missing-Children
+- Roadwork (ongoing)
+  - Ohio Turnpike keeps two lanes each way at the Maumee River through winter. Walbridge Rd (Lake Twp) closed about 3 weeks from ~Nov 30 for water-line work. No major I-75/I-475 closures found for this week; check OHGO.
+  - Source: https://www.toledoblade.com/local/2026/11/08/road-warrior-turnpike-remain-2-lanes-each-way-maumee-river-winter/stories/20261108083 ; https://ohgo.com/toledo
+- Lawsuits (ongoing): Naviance/PowerSchool $17.25M settlement approved Aug 19; claim deadline passed; payment date not announced. Also, Lucas County jail cuts and Blade closure may generate legal filings; none verified. Source: https://www.powerschoolnaviancesettlement.com/
+- Invasive species (ongoing): spotted lanternfly is in every Ohio county under a statewide quarantine; scrape egg masses into soapy water or alcohol. Source: https://agri.ohio.gov/divisions/plant-health/invasive-pests/invasive-insects/slf
+- Protests and demonstrations: none found for the next 7 days.
+- Kids / Poison Control: nothing new found; (ongoing) keep child-resistant products locked up; Poison Help 1-800-222-1222.
+
+EMERGING TECH WATCH
+- Geoengineering (ongoing)
+  - Nature Climate Change study: stratospheric aerosol injection may suit offsetting short-lived methane warming (median about US$2,000 per tonne of methane); governance and who-decides questions dominate. No field test, no local spraying or Ohio action found.
+  - Source: https://www.nature.com/articles/s41558-026-02822-7
+- 6G / sensing (updated)
+  - 3GPP Release 20 integrated sensing (ISAC) work focuses on drone/aerial-object detection by base stations; its privacy study found no normative privacy solution (recommends data minimization; passive eavesdropping can't be prevented); a Sensing-SEC work item continues. 3GPP RAN#114 meets Dec 7-10. Research/trial stage; no Toledo deployment.
+  - Source: https://www.3gpp.org/ftp/Specs/PDF/2026-09/Rel-20/33_series/33777-k00.pdf ; https://rcrwireless.com/20261202/private-5g/isac-gets-down-to-real-business-the-case-for-sensing-on-private-5g
+- Smart dust: nothing on true micro-sensor swarms or surveillance found today.
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no spill, overflow or fish-kill notice. Toledo Harbor navigation dredging scheduled through January 2027; Port seeking bids (due Dec 17) to dredge polluted sediment. (The Ottawa River spill above is a separate river.) Source: https://lakeerieinquiry.org/infrastructure/2026-11-23-port-seeks-bids-dredge-polluted-mud-maumee
+- Lake Erie: 2026 bloom season over (NOAA severity 3.4); Maumee Bay State Park advisory still listed with last reading 4.15 ug/L on Oct 1; next bloom forecast May 2027. Ottawa River oil not reported in the lake. Source: https://coastalscience.noaa.gov/science-areas/habs/hab-forecasts/lake-erie/
+- Air: AQI Moderate, Ohio EPA stations 52-65, PM2.5 main pollutant. No smoke, ozone or flaring notices; no mold count published. Source: https://epa.ohio.gov/static/Public/DAPC/AirNow/OhioAQIreport.HTM
+- Fog: none at Toledo Express (10 mi visibility, overcast, 45F at 5 a.m.); NWS says patchy fog tonight is possible but low confidence; no Dense Fog Advisory. High upper 50s; rain Friday (0.1-0.3 in), stronger system Sunday with 30-40 mph gusts. Source: https://forecast.weather.gov/MapClick.php?zoneid=OHZ003
+- Water: Washington Twp boil advisory lifted Nov 24; no new boil advisories. Water mains/sewers, gas leaks (last: 3016 Daleford Dr Nov 17), rail (last: CSX Manhattan derailment Oct 23, no spill), clothing recalls, car seats/strollers: nothing new found.
+- Smart dust (see above).
+
+SKY
+- Dec 13-14: Geminids peak (best night Sun Dec 13 into Mon Dec 14, ~11:50 p.m.-6:50 a.m.; moon ~22% and sets 9:20 p.m.; radiant highest 2-3 a.m.). Nothing notable in the next 7 days; cloudy skies likely Fri-Sat with rain. Source: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
+
+FULL DETAILS: this file is the full routine edition.
