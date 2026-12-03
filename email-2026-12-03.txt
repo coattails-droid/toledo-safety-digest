@@ -1,0 +1,74 @@
+Toledo Daily Digest + Emerging Tech Watch - Thursday, December 3, 2026
+- No new acute emergencies confirmed in last 24-48 hours requiring immediate action (no new boil advisories, shelter-in-place, major spills, or road closures). Carried/updated items from prior: MC Tank Transport hazmat incident (ongoing resident health/lawsuit developments); measles statewide (400 cases as of Nov 30, with Defiance County case noted Dec 2); holiday traffic patrols; roadwork. All carried items re-verified where possible via searches. Lot codes and full details: https://github.com/coattails-droid/toledo-safety-digest/blob/main/digest-2026-12-03.txt
+- New/updated today: Measles update with Defiance County case report.
+- Items marked (ongoing)/(updated) carried from prior and re-verified via searches Dec 2-3.
+
+**NEEDS ATTENTION**
+- MC Tank Transport hazmat incident (updated/ongoing; Oct 20 primary incident with Nov 25-29 reporting on effects)
+  - Glycidyl methacrylate release at 1266 Progress Ave., North Toledo (prior resolved Oct 23 all-clear per mayor/EPA, employee error); EPA air monitoring ended Nov 23 with no detections above screening levels; ongoing resident health symptoms (headaches, breathing issues), independent monitoring for formaldehyde, lawsuits (9+ filed, seeking consolidation), long-term health monitoring plans (cancer etc.). Recent town hall Nov 25 on lingering concerns. What to do: Monitor Toledo Fire/EMA/local news for updates; report claims to company line if applicable (888-271-0577); seek medical help for symptoms.
+  - Sources: https://newsforce247.com/epa-has-stopped-monitoring-the-mc-tank-leak-site-but-north-toledos-questions-have-not/ ; https://dailywise.com/city/perrysburg-oh/epa-has-stopped-monitoring-the-mc-tank-leak-site-but-north-toledos-questions-have-not/ ; prior EPA/Blade links.
+- Holiday weekend traffic safety (updated/ongoing)
+  - Extra traffic patrols/saturation for holiday weekend (impaired driving focus) through Sunday in Toledo PD and Wood County areas; no specific checkpoint locations announced. What to do: Drive sober; plan extra time.
+  - Source: https://www.toledoblade.com/local/police-fire/2026/11/25/extra-traffic-patrols-planned-for-holiday-weekend/stories/20261124117
+
+**MEASLES (top priority; statewide active)**
+- Ohio statewide (updated; ODH/measlesusa.com ~Nov 26-Dec 2)
+  - 400 cases in 30 of 88 counties as of Nov 30 (up from ~371, +42 new cases past week); new/updated counties include Harrison (+5), Medina (12 new in recent data), others. NW Ohio low/unchanged in most (Wood 1 new, Hancock 1, Ottawa 1; Lucas none new listed). Additional Dec 2 report of measles case in Defiance County.
+  - What to do: Confirm MMR status (two doses ~97% effective); if exposed/symptomatic call provider before visiting.
+  - Source: https://measlesusa.com/state/oh/ and https://wisevoter.com/world/us/oh/2026/11/30/ohio-measles-cases-reach-400-2026 ; https://www.daytondailynews.com/tncms/asset/editorial/c9efb17d-7b6a-5ea7-85f7-b35665a43ab5 ; https://www.toledoblade.com/local/breaking (Dec 2 Defiance mention).
+- PAHO measles-elimination review (ongoing)
+  - US lost elimination status due to outbreaks; national cases high.
+  - Source: https://www.cleveland19.com/2026/11/16/tracking-ohios-measles-cases-us-loses-elimination-status/
+- NW Ohio exposure sites (no new sites reported recent days)
+  - Prior listings carried until symptom watch ends; no open exposure sites beyond prior in relevant counties. Defiance case exposure details not yet detailed in reports.
+  - Source: Related dispatch/ODH reports.
+- School rules (ongoing): Current rules remain.
+
+**WORTH KNOWING (TOLEDO)**
+- City of Toledo/Lucas County layoffs/budget (updated/ongoing; recent Nov)
+  - Announcements of layoffs and position eliminations amid budget; council discussions on impacts (10 layoffs, 47 positions in Lucas County noted).
+  - What to do: Monitor https://toledo.oh.gov or local news for service impacts.
+  - Sources: https://www.toledoblade.com/local/city ; https://www.toledoblade.com/local
+- Carried recalls (ongoing) and new CPSC/FDA items
+  - Wise Wife Brand Ground Cinnamon (FDA Class II; 110g clear plastic; lead concerns; return for refund).
+  - OsteoDenx capsules (FDA Nov 13; undeclared milk/allergy).
+  - Tainted supplements (FDA Nov 12; Candy Power For Man Honey - tadalafil; 10 Day Forecast - sildenafil/acetaminophen).
+  - Other: Family Farmstead raw cheddar (Listeria), Laub's hay cubes (botulism), Fresh to You sausage biscuit (Listeria), Brad's kale chips (thallium), Eugia vancomycin (glass), Once Upon a Farm toddler bars (choking), Bose S1 Pro battery packs, Gourmia air fryers, Kakgold RC car (button battery), Lexus NX meter software, Cummins Onan P5000iDF EFI generators (CPSC; fuel ejection/fire), Medline beds/rails/mattresses (FDA; fire/entrapment), Huffy Buzz Cerana T2 e-trike (CPSC; wheels loosen), Sharper Image tabletop fire pits (CPSC).
+  - New nationwide (Nov 25 CPSC examples; Toledo-specific impact not confirmed): Justforjoyful farm animals refrigerator magnets (lead/phthalates); Zenara 4-in-1 CO/natural gas detectors (failure to alert); YALE-Direct YATORP youth ATVs (crash hazard); YiHe-US Easymake bed rails (entrapment/asphyxiation); YY Vertical hangboard holders (fall hazard). Check FDA/CPSC for details if purchased.
+  - Source links in prior file/repo and https://www.cpsc.gov/Recalls
+- Missing persons (ongoing)
+  - No active AMBER or endangered missing alerts for Lucas/Wood/Monroe (Ohio AG/BCI recent lists).
+  - Long-standing: Brian Bailey, 16, missing from Oregon, Ohio since 11/6/2025; Lucas County Sheriff's Office (419) 213-4975.
+  - Source: Ohio AG missing persons lists.
+- Roadwork (updated/ongoing)
+  - Ohio Turnpike bridge redecking at Maumee River continues (two lanes each direction on westbound half); potential peak-period congestion. Napoleon Bypass US 6/24 (Henry County) bidirectional traffic on eastbound side.
+  - Other: I-75 left lane closings possible Michigan border to Maumee River (drain cleaning); southbound right lane closed approaching Cygnet interchange (Wood County) for slope repair until ~Nov 25. Walbridge Road (Lake Twp) closed ~3 weeks starting ~Nov 30 for water line work (detour via E Broadway, SR 795, Luckey). Future I-75 interchange overhaul planned starting 2027.
+  - What to do: Check OHGO or ODOT District 2 for real-time; plan extra time for holiday travel.
+  - Sources: https://www.toledoblade.com/local/transportation/2026/11/23/road-warrior-turnpike-project-napoleon-work-pose-holiday-delay-hazards/stories/20261122104 ; ODOT/OHGO; https://www.toledoblade.com/local/transportation/2026/11/25/water-line-work-to-close-lake-township-road/stories/20261125008 ; https://www.toledoblade.com/local/breaking
+- Protests & demonstrations: None announced.
+- Toyota recalls (ongoing)
+  - Tundra camshaft (~62,000 MY 2022-2023/2025-2026 non-hybrid; supplier lot issue; camshaft could snap/loss of motive power); check VIN at Toyota.com/recall or nhtsa.gov/recalls; free dealer repair; letters by mid-Jan 2027. Source: https://pressroom.toyota.com/toyota-recalls-certain-model-year-2022-2023-and-2025-2026-toyota-tundra-vehicles/
+  - Lexus/Takata front-passenger airbag (~314,000 vehicles; degraded inflator risk); check VIN; free replacement. Source: https://pressroom.toyota.com/toyota-recalls-front-passenger-airbags-in-certain-vehicles/
+
+**EMERGING TECH WATCH**
+- Geoengineering (ongoing; nothing new in deployment)
+  - Prior coverage on private investment in SRM and geopolitics; no local spraying; Ohio HB 290 in committee.
+  - Sources: Prior links.
+- 6G cellular (ongoing)
+  - Nokia testing integrated sensing; Nova FCT prototype; 3GPP SA2#178 meeting Nov 16-20. Research only, no U.S. deployment.
+  - Source: Prior telecom reports.
+- Smart dust (new/ongoing)
+  - Foresight review of micro-sensor swarms/surveillance (Scienmag); research-stage only.
+  - Source: Prior scienmag link.
+
+**ALL CLEAR / NO CHANGE**
+- Maumee River: no new spill, sewage, fish-kill or algae notice; Toledo Harbor dredging continues (USACE Sep-Dec); Swan Creek E. coli advisory still posted (carried).
+- Lake Erie: NOAA HAB bulletin (Nov 19-23 final/seasonal assessment): 2026 bloom season ended (SI 3.4 moderate); low-moderate activity resolved/lingered low through Nov, no toxins at key sites. Sources: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/ ; https://www.toledoblade.com/local/environment/2026/11/22/2026-algal-bloom-vanishes-questions-arise-lake-erie-future/stories/20261122060
+- Air: Good conditions expected (AQI typically good; PM2.5 main but low); no smoke, ozone, refinery-flaring, or violation notices; no outdoor mold count published. Sources: AirNow/related forecasts.
+- Fog: Patchy/river valley fog or mist possible morning (NWS: patchy fog before 8am, highs ~50°F, clearing; no Dense Fog Advisory); improves with clearing. No active hazmat/smoke plume trapping noted beyond incident response. NWS: high ~50°F today, low ~41°F tonight.
+- Hazmat, gas leaks, rail, water mains/sewers (beyond carried breaks above and ongoing MC Tank): No new incidents confirmed in last 24-48 hours.
+- Water/crops, invasive species, kids/poison control, clothing recalls: Nothing new found.
+- Recall checklist: Food/bev and meds/supplements = items above (new KIND granola, Abdallah candies, supplements nationwide); children's products = Kakgold carried + new magnets/bed rails; car seats/strollers = none; electronics battery = Bose carried + new tools; appliances = Gourmia carried, generators/fire pits; clothing = none.
+
+**SKY**
+- Mostly sunny morning then partly cloudy (high ~50°F, low ~41°F); no notable events (no eclipses, meteor peaks, aurora forecasts reaching northern Ohio, or bright planet events in next 7 days per NASA/NOAA). Visible conditions good after morning fog. Sources: NWS Cleveland forecasts, NOAA Space Weather.
