@@ -1,0 +1,69 @@
+Toledo Daily Digest + Emerging Tech Watch - Friday, December 4, 2026
+(Compact email edition; full details: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-04.txt)
+
+SUMMARY
+- Action today: the Ottawa River spill is now confirmed as DIESEL from TARTA's underground tanks (updated); Defiance County measles exposure sites remain open (watch through Dec 11-15); the Bowling Green Endangered Missing Adult alert (William Spencer, 75) is still active. New today: nationwide recall of Raw Shrooms Rest Blend Gummies (Amanita muscaria) and several CPSC recalls. No new boil orders, shelter-in-place orders, gas/rail incidents or Dense Fog Advisory found.
+
+MEASLES (top priority; active)
+- Defiance County case (ongoing, first reported Dec 2)
+  - High-school-aged student at Four County Career Center (near Archbold), also enrolled in Defiance City Schools. Exposures reach Defiance, Williams and Paulding counties; health department asks exposed people to complete its Close Contact Investigation form.
+  - Exposure sites: Nov 20, C&H Bowling Lanes, Defiance, 3:30-7:30 p.m. (watch ends Dec 11); Nov 21, C&H Bowling Lanes, 10 a.m.-2 p.m. (watch ends Dec 12); Nov 23, Bryan Lanes, Bryan, 3-9 p.m. (watch ends Dec 14); Nov 24, Dr. Timothy Hogan's Office, Oakwood, 9 a.m.-12:30 p.m. (watch ends Dec 15). Watch end = 21 days after exposure (my calculation).
+  - What to do: check MMR status (2 doses ~97% effective); watch for fever, cough, rash; stay home and call your provider BEFORE visiting.
+  - Source: https://www.toledobuzz.com/2026/12/03/measles-case-confirmed-in-defiance-county-bowling-alleys-and-a-doctors-office-on-the-exposure-list/ ; https://www.wtol.com/article/news/health/measles-case-confirmed-defiance-county/512-076f6734-1dff-4577-a627-4ed8ba247fcf
+- Ohio statewide (ongoing)
+  - 400 cases in 30 of 88 counties per ODH (latest cited update Nov 26, before the Defiance case; 45 in 2025). Third outbreak of 2026. No newer ODH update found today.
+  - Source: https://www.cincinnati.com/story/news/health/2026/12/02/ohio-measles-outbreak-schools-bowling-alleys-3-counties/93050128007/
+- Lucas County: no open exposure sites found today.
+
+NEEDS ATTENTION
+- Ottawa River diesel spill, north Toledo (updated)
+  - EPA/city: confirmed product is diesel; TARTA's two underground tanks at its bus garage (300 Phillips Ave area) are believed the source. TARTA is pumping the tanks and the sewer line to the outfall; EPA keeps pumping the river; more boom at the outfall. 7,000+ gallons of oil/water mix collected (up from ~6,000). Dead fish were reported earlier at the outfall. No reported impact on drinking water or Lake Erie.
+  - What to do: avoid the river bank near Phillips Ave; report new sheen or oiled wildlife; follow EPA/city updates.
+  - Source: https://response.epa.gov/site/site_profile.aspx?site_id=17518 ; https://www.wtol.com/article/news/local/officials-confirm-diesel-in-ottawa-river-spill-tarta-to-pump-underground-tanks/512-8a5a0560-4cb6-49fd-8254-4d9a568239dd ; https://www.toledobuzz.com/2026/12/03/the-ottawa-river-spill-has-a-cause-a-leaking-diesel-tank-at-tartas-bus-garage/
+- Endangered Missing Adult Alert, Bowling Green (ongoing, issued Dec 2)
+  - William Spencer, 75, has dementia; last seen on Greystone Drive in a Cleveland Browns windbreaker, sweatshirt, jeans and orange hat (walked away Nov 29). Bowling Green Police (419) 352-2571 or 911.
+  - Source: https://www.ohioattorneygeneral.gov/CMSWebParts/AGWebParts/MissingAdults/PosterLoad.aspx?id=31065
+- MC Tank Transport chemical release, North Toledo (ongoing, no update)
+  - Glycidyl methacrylate release Oct 20; EPA air monitoring ended Nov 23 with no detections above screening levels; residents report symptoms; lawsuits filed. Seek medical care for symptoms.
+  - Source: https://apnews.com/article/toledo-chemical-release-ohio-hazmat-bdb36e0f9153a1a4450f73ae2321cdc7
+
+WORTH KNOWING (TOLEDO)
+- Maumee River boat rescue (new, Dec 3 ~10:10 p.m.): a man whose boat took on water was rescued from an island across from the Maumee River Yacht Club; no injuries reported. Source: https://www.13abc.com/2026/12/04/man-rescued-maumee-river-after-boat-takes-water/
+- Traffic: crash caused a backup on southbound I-475/US-23 this morning. No full I-75 closures reported; check OHGO. Source: https://www.13abc.com/2026/12/04/crash-causes-backup-southbound-i-475us-23/ ; https://ohgo.com/toledo
+- Swan Creek vehicle rescue, downtown (Dec 3, ongoing): vehicle pulled from the creek, no one found in initial search; cause not released. Source: https://www.wtol.com/article/news/local/crews-search-swan-creek-after-vehicle-pulled-from-the-water/512-cf0593d8-d1d1-4949-a83c-7760b27eea79
+- Lucas County recount (updated): board apologized after 2,567 omitted early ballots changed the Ohio House District 44 result; recount under way. Source: https://www.wtoc.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/
+- Toledo Blade (ongoing): WARN notice to cease publication Dec 31 (116 layoffs). Source: https://www.wtol.com/article/news/local/the-blade-files-warn-notice-plans-dec-31-closure-affecting-116-employees/512-a5663edc-053e-48ca-81b3-34d8939c387d
+- PUCO public hearing on Toledo Edison rate request Thu Dec 17, 6 p.m., 640 Jackson St. (ongoing). Source: https://www.toledobuzz.com/2026/12/03/toledobuzz-midnight-briefing-tarta-named-in-the-oil-spill-2567-ballots-flip-a-race-and-elle-fanning-says-forever/
+- OVI (ongoing): no checkpoint announced for Lucas/Wood in the next 7 days (last Lucas: Nov 13, 1470 S. McCord Rd); statewide holiday impaired-driving patrols under way. Source: https://statepatrol.ohio.gov/media/all-news/patrol-focuses-on-removing-impaired-drivers-from-ohio-roadways-during-holiday-season
+- Recall checklist
+  - Food/beverages: USDA FSIS Dec 2 (ongoing, Class I) Century Packing chicken Vienna sausage (BRUSHY CREEK / AMERICAN VALLEY / AMERICAN GARDEN 5 oz, est. P-7375; ineligible Chinese chicken powder; ~184,175 lb; Maryland retail and Missouri/Texas institutions, no Ohio listed). FDA E. coli O145:H28 outbreak (35 cases, no food identified). Source: https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/03/chicken-vienna-sausage-products-recalled/93068731007/
+  - Medications/supplements (new, Dec 3): Raw Shrooms Rest Blend Gummies, ALL bottles (white bottle, purple spotted mushroom cap), contain Amanita muscaria and can cause poisoning; nationwide, Ohio retailers may have it. Do not eat; contact Raw Shrooms (530) 592-8755. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk
+  - Children's products (CPSC, new Dec 3): Harppa convertible high chairs expanded recall (fall/entrapment); LeMieux children's horseback stirrups (fall); 509 / 509-for-Polaris youth helmets (lead); plus CPSC warnings on Pishuw, Baby Bliss Nest and Original RestNest infant support cushions. Stop using; see CPSC for remedy. Source: https://www.cpsc.gov/Recalls
+  - Electronics/fire risk (new): AnkerWork S500 speakers sold by Fantasia Trading (overheating/fire). Source: https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards
+  - Household (new): Sonew hair dryers (electrocution); Hunt Arsenal climbing stick aiders (fall; hunting gear). Source: https://www.cpsc.gov/Recalls
+  - Car seats/strollers: none found. Clothing/footwear: none found beyond youth helmets above.
+  - Carried (ongoing): Medline electric beds, B. Braun Dialog+ sets, Beaver MiniBlade, Prime Food dried croaker (botulism; lot 24215 distributed to Ohio), Abdallah Candies fudge, Tandem Mobi pumps. Details in repo file.
+- Toyota/Lexus (ongoing)
+  - Sienna Hybrid 2022-2026 (26V690): 228,367 vehicles, second-row seat back may unlock in crash; free update; letters Dec 7-21. Lexus NX 2022-2024 (26V687): 68,356; display may not show oil-pressure/coolant/charge warnings; free software update. Tundra camshaft (26V750, letters from Dec 28); Takata airbag inflators (26V748: 2002-2010 SC430, 2011 IS250, 2017 GX460 and others, 314,029 total; letters from Dec 28; rupture risk). Check VIN at nhtsa.gov/recalls or toyota.com/recall. Source: https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V687-4904.pdf ; https://www.recalledornot.com/toyota-lexus-takata-recall
+- Missing persons (ongoing): besides Bowling Green above, no AMBER/Endangered alert for Lucas or Monroe counties; a missing juvenile near Collingwood Blvd was reported without name or endangered status, so not listed. Source: https://www.ohioattorneygeneral.gov/Law-Enforcement/Local-Law-Enforcement/Missing-Adult-Alert
+- Roadwork (ongoing): Turnpike keeps two lanes each way at the Maumee River through winter; Walbridge Rd (Lake Twp) closed ~3 weeks from ~Nov 30 for water-line work. Source: https://ohgo.com/toledo
+- Lawsuits (ongoing): Naviance/PowerSchool settlement claim deadline passed; MC Tank release suits continue. Source: https://www.powerschoolnaviancesettlement.com/
+- Invasive species (ongoing): spotted lanternfly statewide quarantine; scrape egg masses into soapy water. Source: https://agri.ohio.gov/divisions/plant-health/invasive-pests/invasive-insects/slf
+- Protests: none found for the next 7 days. Kids / Poison Control: see Amanita gummies above; Poison Help 1-800-222-1222.
+
+EMERGING TECH WATCH
+- Geoengineering (ongoing): Nature Climate Change study on stratospheric aerosol injection for methane warming; no field test or local action found. Source: https://www.nature.com/articles/s41558-026-02822-7
+- 6G / sensing (ongoing): 3GPP Release 20 ISAC work and privacy study continue; RAN#114 meets Dec 7-10; no Toledo deployment. Source: https://www.3gpp.org/ftp/Specs/PDF/2026-09/Rel-20/33_series/33777-k00.pdf
+- Smart dust: nothing new found.
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no spill, overflow or fish-kill notice (boat rescue above is not a pollution event); Toledo Harbor dredging through Jan 2027; bids due Dec 17. (Ottawa River diesel spill is a separate river.)
+- Lake Erie: bloom season over; next forecast May 2027; Ottawa River diesel not reported in the lake. Source: https://coastalscience.noaa.gov/science-areas/habs/hab-forecasts/lake-erie/
+- Air: no AQI alert, smoke, ozone or flaring notices found; no mold count published. Source: https://epa.ohio.gov/static/Public/DAPC/AirNow/OhioAQIreport.HTM
+- Fog: patchy mist at Toledo Express about 1-5 a.m.; visibility ~7 mi by 6 a.m.; clearing as rain arrives; high near 55F; no Dense Fog Advisory and no active plume to trap. Source: https://forecast.weather.gov/MapClick.php?zoneid=OHZ003
+- Water/boil advisories, water mains/sewers, gas leaks, rail, DUI, car seats: nothing new found.
+
+SKY
+- Geminids peak night of Sun Dec 13 into Mon Dec 14 (moon ~22%, sets ~9:20 p.m.). Nothing notable in the next 7 days; cloudy with rain today. Source: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
+
+FULL DETAILS: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-04.txt
