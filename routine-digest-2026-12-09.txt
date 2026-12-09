@@ -1,0 +1,107 @@
+Toledo Daily Digest + Emerging Tech Watch - Wednesday, December 9, 2026
+
+SUMMARY
+- Action today: Four Defiance County measles exposure sites are still open (watches end Dec 11-15). Ohio's statewide count is still 456 cases in 31 counties (latest ODH data Dec 3; next update likely Thu Dec 10). New northwest Ohio measles reports: Van Wert County (4 confirmed, 3 suspected; Dec 8) and Allen County, Ohio (1 adult; Dec 6-7). Neither listed public exposure sites.
+- Updated: EPA's Dec 7 update on the Ottawa River diesel spill says about 80,000 gallons of oil/water mix have been collected, up from about 19,200 on Dec 4. TARTA dug out part of the sewer to make a recovery trench, and boom is still in the river.
+- New today: the southbound lane of Huron Street is closed between Madison and Jefferson for utility work. Two small events are listed for this afternoon and evening: "Justice for Nate LaBelle" at 4:30 p.m. and a petition-signing event at 6:30 p.m.
+- Weather: sunny, high near 44. No Dense Fog Advisory. The Toledo Express (KTOL) observation at 7:30 a.m. was clear with about 9-10 miles visibility. No boil orders, shelter-in-place orders, gas or rail incidents, or AMBER alerts found.
+
+MEASLES (top priority; active)
+- Ohio statewide (ongoing; no ODH update newer than Dec 3 found)
+  - 456 cases in 31 of 88 counties (+56 in a week; 891% above 2025's 46). Largest: Geauga 73, Ashtabula 66, Wayne 60. 46 hospitalizations. The Van Wert, Allen and Putnam county cases reported Dec 4-8 may not be in this count yet.
+  - Outside NW Ohio: Public Health of Dayton & Montgomery County reported a possible exposure at the Miami Valley Hospital Berry Women's Center, 1 Wyoming St., Dayton, from 4:02 a.m. Thu Dec 3 through 6:40 a.m. Fri Dec 4 (watch ends about Dec 25).
+  - Source: https://ohiocapitaljournal.com/2026/12/07/ohio-reports-456-measles-cases-so-far-this-year-an-891-increase-compared-to-last-year/ ; https://www.cincinnati.com/story/news/health/2026/12/08/ohio-measles-cases-2026-spread-dayton-montgomery-county/93143621007/
+- Defiance County case (ongoing, confirmed Dec 1)
+  - High-school student at Defiance City Schools and Four County Career Center; exposures in Defiance, Williams and Paulding counties.
+  - Open sites (watch end = 21 days after exposure):
+    - C&H Bowling Lanes, Defiance: Fri Nov 20, 3:30-7:30 p.m. (watch ends Dec 11)
+    - C&H Bowling Lanes, Defiance: Sat Nov 21, 10 a.m.-2 p.m. (watch ends Dec 12)
+    - Bryan Lanes, Bryan: Mon Nov 23, 3-9 p.m. (watch ends Dec 14)
+    - Dr. Timothy Hogan's Office, Oakwood: Tue Nov 24, 9 a.m.-12:30 p.m. (watch ends Dec 15)
+  - What to do: if you were there in those windows, complete the Defiance County Health Department's Measles Close Contact Investigation Form; check MMR status; watch for fever, cough, red eyes, rash; call your provider BEFORE visiting.
+  - Source: https://www.wtol.com/article/news/health/measles-case-confirmed-defiance-county/512-076f6734-1dff-4577-a627-4ed8ba247fcf
+- Van Wert County (new report, Dec 8)
+  - The Van Wert County General Health District reports 4 laboratory-confirmed cases, 3 suspected cases and 56 contacts. It is investigating exposures and notifying contacts. No public exposure-site list was released.
+  - What to do: anyone with symptoms or a possible exposure should stay away from others and call their provider before going in. The health district is taking MMR appointments, including for children as young as 6 months: 419-238-0808.
+  - Source: https://www.timesbulletin.com/2026/12/08/news/health-department-reports-four-confirmed-measles-cases-in-van-wert-county/
+- Allen County, Ohio (Lima) (new report, Dec 6-7)
+  - Allen County Public Health confirmed one measles case in an adult resident and is contacting people who may have been exposed. It said it will notify the public promptly if any public exposure locations are identified. None have been listed so far.
+  - Source: https://www.adaicon.com/news/202612/allen-county-public-health-confirms-case-measles ; https://www.limaohio.com/top-stories/2026/12/06/measles-case-confirmed-in-allen-county/
+- Putnam County (ongoing, Dec 4): one adult case; the health department is contacting people who may have been exposed. No public exposure sites listed. Source: https://www.limaohio.com/top-stories/2026/12/04/one-measles-case-confirmed-in-putnam-county/
+- Lucas/Wood: no open exposure sites found (Lucas County's September Amtrak exposure is long past its watch).
+
+NEEDS ATTENTION
+- Ottawa River diesel spill, north Toledo (updated; EPA update Dec 7)
+  - Over the weekend, TARTA pumped diesel/water mix from the sewer and from observation wells around its underground storage tanks. It lowered a camera into the sewer, found where the diesel was entering, and dug out that stretch to make a trench. Oil/water reaching the trench is pumped into on-site tanks for disposal, and crews have started repairing the sewer. Boom remains in the river.
+  - To date: about 80,000 gallons of oil/water collected, about 40 cubic yards of diesel-impacted debris and about 80 cubic yards of soil.
+  - What to do: avoid the river bank near the outfall/Phillips Ave; report new sheen.
+  - Sources: https://response.epa.gov/site/site_profile.aspx?site_id=17518 ; https://www.13abc.com/video/2026/12/09/80000-gallons-oilwater-mix-collected-so-far-after-tarta-diesel-spill-epa-says/
+- MC Tank Transport chemical release, North Toledo (ongoing)
+  - Ohio EPA oversees cleanup; EPA air monitoring ended Nov 23 (no GMA above screening levels); independent testing expected into January. At least nine lawsuits filed; no settlement reported.
+  - Source: https://www.toledoblade.com/local/environment/2026/12/04/ut-medical-researchers-present-their-own-soot-data-from-mc-tank-transport-explos/stories/20261203096
+
+WORTH KNOWING (TOLEDO)
+- Recall checklist (no new recalls affecting the Toledo area since the Post cereal recall on Dec 7; no new CPSC recalls since Dec 3)
+  - Food and beverages (ongoing): Post Consumer Brands recalled 22 berry-cereal products nationwide (FDA, Dec 7). An incorrect cutting process made hard clumps, which led to 3 choking and 2 dental-injury complaints. Only boxes whose Best If Used By date contains "PC" or "PD" are recalled. Do not eat; return to the store for a refund; Post 1-800-431-7678. Full best-by code list: see bottom of this file. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk
+  - Food and beverages (ongoing): Augason Farms Vegetable Medley 32.5-oz cans (undeclared wheat); NOVACAB/Suspiros cakes (Listeria). A Rabbit Creek Butterscotch Cookie Mix recall (undeclared peanut, Dec 7) covers 29 units sold at one Pennsylvania store, so it is not relevant to Toledo. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+  - Medications and supplements (new, FDA Dec 8): Gland Pharma (distributed by Glenmark) recalled two batches of Phytonadione Injectable Emulsion, USP 10 mg/mL (vitamin K), single-dose 1 mL ampuls, because the glass ampuls can break or shatter when opened. There were 16 complaints, 5 of them with cuts to healthcare workers. This is a hospital/clinic product; facilities should check their stock. Ongoing: Raw Shrooms Rest Blend Gummies (Amanita muscaria); PRE-FORMANCE BLACK pre-workout (undeclared DMAA). Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml
+  - Children's toys and products (ongoing, CPSC Dec 3): Harppa convertible high chairs (fall/entrapment, expanded); LeMieux junior riding stirrups; 509/Polaris youth helmets (lead). CPSC also warned against Baby Bliss Nest, Pishuw DreamCradle and The Original RestNest infant support cushions (suffocation). Source: https://www.cpsc.gov/Recalls
+  - Electronics with battery/fire risk (ongoing): AnkerWork S500 speakers (overheating/fire). Household appliances (ongoing): Sonew hair dryers (electrocution). Source: https://www.cpsc.gov/Recalls
+  - Clothing (ongoing): Qpancy children's pajama sets (CPSC Nov 19; ~1,309 sold on Amazon Mar-Aug 2026; fail the children's sleepwear flammability standard, burn hazard; long-sleeve button-front top with pocket and shorts, sizes 120-150; stop using, cut in half, email a photo to qpancyrecall@outlook.com for a refund). Source: https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear
+  - Car seats and strollers: no new recalls found.
+- Toyota/Lexus (ongoing): Lexus NX 2022-2024 (26V687, 68,356; the instrument display may omit oil-pressure, coolant or charging warnings; free software update). Takata front-passenger airbag inflator recall on older Lexus SC/IS/GX and Toyota Corolla/Tundra/Sequoia/4Runner (26V748, 314,029; rupture risk; letters from Dec 28). Tundra camshaft (26V750, ~62,490; stall/loss of power). No do-not-drive notice and no new Toyota campaign found. Check your VIN at nhtsa.gov/recalls or toyota.com/recall. Source: https://pressroom.toyota.com/toyota-recalls-front-passenger-airbags-in-certain-vehicles/
+- Missing persons: no active AMBER Alert or Endangered Missing Adult/Child Alert for Toledo, Lucas or Wood counties, or Monroe County, Michigan, on the Ohio Attorney General's alerts page this morning. The newest endangered adult alert (Angel Marie Depugh, Ross County, missing since Dec 8) is outside northwest Ohio. William Spencer, 75, Bowling Green, is still off the active-alert list, and no official "found" report was located. Source: https://www.ohioattorneygeneral.gov/Law-Enforcement/Local-Law-Enforcement/Ohio-Missing-Persons/Missing-Persons-Alerts
+- Roadwork (updated)
+  - NEW today: Huron Street's southbound lane is closed between Madison and Jefferson avenues for utility work today, Wed Dec 9. No detour is posted; Ontario and St. Clair streets are the closest alternatives. Source: https://www.toledoblade.com/local/transportation/2026/12/08/utility-work-close-southbound-huron-street-1-day/stories/20261208120
+  - I-75 southbound left lane closed between the Cygnet and North Baltimore interchanges, 8:30 a.m.-3 p.m., through today, Wed Dec 9.
+  - Flag zones: SR-64/65 near Reitz Rd north of Haskins, from Tue 8 a.m. to Wed 5 p.m. (Reitz closed at the intersection; detour via Ovitz and Hull Prairie); SR-65 west of SR-235, Wed-Fri.
+  - US-23 southbound lane closures nightly 9 p.m.-6 a.m., Mon-Fri, between the Michigan line and I-475 (crack sealing).
+  - Ohio Turnpike bridge redecking over the Maumee River: lane closures both directions. US 6/24 through Napoleon: two-way traffic on the eastbound side.
+  - Source: https://www.toledoblade.com/local/transportation/2026/12/06/road-warrior-glkendale-u-s-23-affected-by-late-season-work/stories/20261206095
+- Protests & demonstrations (today; event listings only): "Justice for Nate LaBelle" today, Wed Dec 9, 4:30 p.m., Toledo Safety Building. The family of a hit-and-run victim is seeking answers from police. A "Surviving Capitalism Together" holiday card-making and petition-signing event (Flock surveillance) is today, 6:30-8 p.m., Sigmond Sanger Branch Library. No road closures announced. Sources: https://happeningnext.com/event/justice-for-nate-labelle-eid3a0edppt13 ; https://allevents.in/toledo/surviving-capitalism-together-december-diy-holiday-card-making-and-petition-signing-event/200031198344858
+- Maumee Kroger fire (ongoing): the store at 1435 Reynolds Rd is still closed after the Dec 6 deli fire; no reopening date found. Source: https://www.wtol.com/article/news/local/maumee-kroger-closes-sunday-evening-after-fire-in-deli-department-reynolds-road/512-9bd24100-48a4-4c0a-a581-2387d33cf850
+- Lawsuits (ongoing): MC Tank suits pending (see above); attorneys advise reviewing paperwork before signing any release. Source: https://www.13abc.com/2026/10/30/attorneys-warn-north-toledo-neighbors-review-paperwork-before-accepting-chemical-release-payments/
+- Invasive species (ongoing): spotted lanternfly statewide quarantine; inspect vehicles and outdoor items before moving them. Source: https://agri.ohio.gov/divisions/plant-health/invasive-pests/invasive-insects/slf
+- Weather: sunny, high near 44, southwest wind 2-6 mph; tonight mostly cloudy, low around 31. Thursday mostly cloudy, high near 44, with a slight chance of rain Thursday night. A weak front brings rain, or a rain/snow mix, Friday. Source: NWS Cleveland zone forecast for Lucas County, 2:46 a.m. ET. https://forecast.weather.gov/MapClick.php?lat=41.6528&lon=-83.5379
+
+EMERGING TECH WATCH
+- Geoengineering (ongoing): Ohio HB 290 (ban on solar radiation modification/cloud seeding) remains in committee. Real Ice's winter 2026-27 Arctic sea-ice thickening campaign at Cambridge Bay, Nunavut, is about to begin (reported Dec 8). No new Ohio-specific action. Sources: https://www.ohiohouse.gov/legislation/136/hb290 ; https://www.theweather.com/news/science/re-freezing-the-arctic-project-thickens-sea-ice-by-50cm-in-bid-to-slow-melting.html
+- 6G (ongoing): NTIA releases its study of the 7.125-7.4 GHz band for commercial use at its Washington symposium tomorrow, Thu Dec 10. On Dec 8, Nvidia signed 6G and AI-RAN agreements with KT and Korea's science ministry, and Ericsson extended its 6G agreement with e& (etisalat) UAE. No Toledo deployment. Sources: https://telecomgazette.com/articles/ntia-to-release-7-ghz-spectrum-study-washington-symposium ; https://www.koreaherald.com/article/10962765
+- Smart dust (ongoing): Cornell's $15M NSF microscopic-robot-swarm project; a Dec 1 paper on data retained by smart-dust swarms as nodes fail. Research stage; no defense or privacy action found. Source: https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no spill, overflow or fish-kill notice; Toledo Harbor dredging continues (Ottawa River spill is separate).
+- Lake Erie: bloom season over; Maumee Bay to Reno Beach today: west winds 5-15 knots becoming south under 10 knots, sunny, waves 1-3 ft falling to 1 ft or less; no spill reported reaching the lake. Source: https://forecast.weather.gov/shmrn.php?mz=LEZ143&syn=LEZ100
+- Air: Toledo AQI in the Good range (third-party readings about 23-35, PM2.5); no smoke, ozone or flaring notice found; no mold count published.
+- Fog: no Dense Fog Advisory (NWS lists no Ohio or Michigan advisories). The NWS Lucas zone forecast does not mention fog; KTOL was clear with about 9-10 miles visibility at 7:30 a.m. Local TV and the NWS Northern Indiana discussion mentioned possible patchy (freezing) fog this morning. No active air plume (MC Tank monitoring ended; the Ottawa spill is a water release).
+- Water/boil advisories (none listed by the City of Toledo), water mains/sewers, gas leaks, rail, kids/Poison Control (1-800-222-1222), DUI checkpoints (none announced for Lucas/Wood in the next 7 days): nothing new found.
+
+SKY
+- Geminids peak the night of Sun Dec 13 into Mon Dec 14; a waxing crescent moon sets around 9 p.m. Sunday, leaving dark skies. No geomagnetic storms expected Dec 9-11 (NOAA SWPC, max Kp ~3.7). Sources: https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/ ; https://services.swpc.noaa.gov/text/3-day-forecast.txt
+
+APPENDIX: Post Consumer Brands berry-cereal recall, best-by codes (only codes containing PC or PD are recalled)
+- Millville Berry Kids Krunch 13 oz (46196): AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 SEP2627PC1 SEP2627PD1 SEP2727PC1 SEP2727PD1 SEP2827PC1 SEP2827PD1
+- Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757): APR1427PDA APR1527PDA APR1627PDA APR1727PDA APR1827PDA APR1927PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1427PDA JUN1527PDA JUN1627PDA JUN1727PDA JUN1827PDA OCT0627PDA OCT0727PDA OCT0827PDA OCT0927PDA OCT1027PDA
+- Great Value Berry Crunch 21 oz (48868): APR1627PDA APR1727PDA APR1827PDA APR1927PCA APR1927PDA APR2027PCA APR2027PDA AUG0727PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1627PDA JUN1727PDA JUN1827PDA
+- Malt-O-Meal Berry Colossal Crunch 34.5 oz (92478): APR1627PCA APR1727PCA APR1827PCA APR1927PCA AUG0827PCA AUG0927PCA JUN1427PCA JUN1527PCA JUN1627PCA OCT0927PCA OCT1027PCA
+- Mom's Best Jungle Berry Crunch 13 oz (46293): AUG0127PCA AUG0227PCA AUG0327PCA AUG0427PCA JUN0927PCA JUN1027PCA JUN1127PCA JUN1227PCA SEP2327PCA SEP2427PC1 SEP2527PC1
+- Malt-O-Meal Berry Colossal Crunch 38.50 oz (14862): APR1327PDA APR1427PDA APR1527PDA APR1627PDA APR1927PCA AUG0727PCA AUG0827PCA AUG0927PCA AUG1027PCA JUN1627PCA JUN1727PCA JUN1827PCA OCT0727PCA OCT0827PCA OCT0927PCA
+- Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299): APR1327PCA APR1427PCA APR1527PCA AUG0727PCA AUG0827PCA JUN1627PCA JUN1727PCA OCT0727PCA OCT0827PCA OCT0927PCA OCT1027PCA
+- Malt-O-Meal Berry Colossal Crunch 26.00 oz (18897): APR1327PCA APR1427PCA APR1527PCA APR1627PCA AUG0727PCA AUG0827PCA JUN1327PCA JUN1427PCA OCT0727PCA OCT0827PCA OCT0927PCA
+- Great Value Berry Crunch 21 oz (50434): OCT0127PCA OCT0127PDA OCT0227PCA OCT0227PDA OCT0327PCA OCT0327PDA OCT0427PCA OCT0427PDA OCT0527PCA OCT0527PDA SEP2927PCA SEP3027PCA SEP3027PDA
+- Chestnut Hill Berry Crunch 13 oz (46980): APR1527PDA APR1627PDA AUG0827PDA AUG0927PDA JUN1527PDA JUN1627PDA OCT0827PDA OCT0927PDA
+- Malt-O-Meal Berry Colossal Crunch 56 oz (06737): APR1327PCA APR1627PCA AUG0727PCA AUG1027PCA JUN1427PCA JUN1527PCA JUN1627PCA JUN1727PCA JUN1827PCA OCT0627PCA OCT0727PCA
+- Malt-O-Meal Berry Colossal Crunch 10 oz (47948): APR1527PCA APR1627PCA AUG0827PCA AUG0927PCA AUG1027PCA JUN1327PCA JUN1427PCA
+- Malt-O-Meal Berry Colossal Crunch with Marshmallows 24 oz (06284): APR1327PDA APR1427PDA AUG0727PDA AUG0827PDA JUN1427PDA JUN1527PDA JUN1627PDA OCT0927PDA
+- Amazon Grocery Big Berry Crunch 13 oz (46923): AUG0427PCA JUN1027PCA SEP2627PC1
+- Golden Valley Berry Krunch 20 oz (42427): APR1627PCA APR1727PCA APR1827PCA APR1927PCA
+- Bowl & Basket Crispy Crunch Berry 13 oz (43492): APR1427PDA APR1527PDA AUG0727PDA AUG0827PDA
+- Kiggins Croco Berry Crunch 13 oz (20856): APR1327PDA APR1427PDA AUG0727PDA JUN1427PDA OCT0627PDA OCT0727PDA
+- Malt-O-Meal Berry Colossal Crunch 26 oz (31860): APR1627PCA AUG0727PCA OCT0627PCA OCT0727PCA
+- Wegmans Berry Corn Crunch 13 oz (46477): AUG0427PCA JUN0927PCA JUN1027PCA
+- Harris Teeter Berry Treasure 13 oz (26620): APR1327PDA JUN1427PDA OCT0727PDA
+- Malt-O-Meal Berry Colossal Crunch 34.5 oz (41016): AUG1027PCA JUN1827PCA
+- Kiggins Croco Berry Crunch 11.7 oz (50801): OCT0427PDA
+Source: https://www.postconsumerbrands.com/news/product-recall-december-2026/
+
+FULL DETAILS: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-09.txt
