@@ -1,0 +1,59 @@
+Toledo Daily Digest + Emerging Tech Watch - Wednesday, December 9, 2026
+- Summary: New MC Tank Terminal glycidyl methacrylate release in North Toledo overnight Dec 8-9 triggered 1-mile evacuation and 3-mile shelter-in-place; residents reported symptoms; ongoing response. Measles cases at 456+ statewide with new Van Wert County cases. Ottawa River diesel spill cleanup advancing (~400k+ gallons removed). No new boil advisories, major gas leaks, rail incidents, or recalls confirmed beyond carried. Lot codes and full details: https://github.com/coattails-droid/toledo-safety-digest/blob/main/digest-2026-12-09.txt
+- Items marked (ongoing)/(updated) carried from prior and re-verified via Dec 8-9 searches.
+
+**MEASLES (top priority; statewide active)**
+- Ohio statewide (updated; ODH/measlesusa.com Dec 3-9)
+  - 456 cases in 31 of 88 counties as of Dec 3 (up from 400, +56 new past week); new Van Wert County cases confirmed Dec 9 (4 confirmed, 3 suspected, 56 contacts); Allen County adult case Dec 7 (no public exposures); Dayton/Montgomery County Berry Women’s Center exposure Dec 3-4 (~100 exposed); other increases noted.
+  - What to do: Confirm MMR status; if exposed/symptomatic call provider before visiting; monitor 21 days.
+  - Source: https://measlesusa.com/state/oh/ ; https://www.hometownstations.com/2026/12/09/van-wert-health-officials-announce-cases-measles-county/ ; prior links.
+- Defiance County exposures (ongoing)
+  - Listed sites and 21-day watches continue.
+  - Source: prior links.
+- PAHO review and school rules (ongoing)
+  - US lost elimination status; rules unchanged.
+  - Source: prior links.
+
+**NEEDS ATTENTION**
+- MC Tank Terminal chemical release (new Dec 8-9 incident)
+  - Glycidyl methacrylate release at MC Tank Terminal (Progress Ave/Matzinger Rd area, North Toledo) late Dec 8; 1-mile mandatory evacuation, expanded to 3-mile shelter-in-place early Dec 9; residents reported burning eyes, dizziness, respiratory irritation; schools/businesses closed; hazmat response ongoing; substance confirmed industrial chemical for plastics/paints.
+  - What to do: Follow local alerts; avoid area; seek medical help for symptoms; monitor City/Toledo Fire updates.
+  - Sources: https://www.1027espn.com/news-daypop/hazardous-material-leak-after-explosion-of-chemical-tank-in-toledo-ohio-prompts-evacuations-shelter-in-place-orders/ ; https://custommapposter.com/article/toledo-chemical-leak-residents-report-dizziness-toxic-smell-hazmat-response/14226 ; https://www.longisland-ny.com/2026/10/25/mystery-chemical-leak-forces-toledo-residents-from-homes-as-hazmat-crews-scramble/ (Dec 8-9 reports).
+- Ottawa River diesel spill (updated/ongoing; Nov 27 origin)
+  - ~400,000 gallons oil/water mix removed from river; ~350,000 from sewer; 161 cubic yards contaminated soil excavated; tanks emptied, no longer leaking; plugs in sewer; plan to replace sewer line.
+  - What to do: Avoid affected areas; monitor EPA/City updates.
+  - Sources: https://www.13abc.com/2026/12/10/epa-says-nearly-half-million-gallons-oilwater-mix-collected-ottawa-river-after-leak-tarta-garage/ ; https://www.13abc.com/2026/12/09/i-team-dozens-environmental-trailers-arrive-tarta-property-amid-epa-response-diesel-spill/ .
+- MC Tank Transport prior incident (updated/ongoing; Oct 2026 primary with Dec 4 UT data)
+  - Carried health/lawsuits concerns; EPA monitoring ended.
+  - What to do: Monitor claims line 888-271-0577.
+  - Sources: prior links.
+
+**WORTH KNOWING (TOLEDO)**
+- Anthony Wayne Bridge crashes (Dec 8)
+  - At least 7 crashes on ice westbound lanes early Dec 8; non-life-threatening injuries; bridge treated with salt/brine; monitoring ongoing.
+  - What to do: Drive cautiously on bridges in winter.
+  - Source: https://wisevoter.com/world/us/oh/toledo/2026/12/09/anthony-wayne-bridge-ice-crashes-toledo ; WTOL/Blade reports.
+- Measles legislative/news (Dec 8-9)
+  - Lawmakers seek to erode health director power amid surge; possible changes to school exclusion rules.
+  - Source: https://www.toledoblade.com/local ; https://www.cincinnati.com/story/news/health/2026/12/08/ohio-measles-cases-2026-spread-dayton-montgomery-county/93143621007/ .
+- Carried items (ongoing/updated)
+  - City/Lucas County budget/layoffs; roadwork (Turnpike, I-75, Walbridge); missing persons (Brian Bailey carried); Toyota recalls (Tundra, Lexus airbag); prior recalls (cinnamon, supplements, etc.).
+  - Sources: prior links and Dec 8-9 Blade searches (no major new).
+- Protests, DUI checkpoints, new roadwork changes: None announced/confirmed in last 24-48 hours beyond carried.
+
+**EMERGING TECH WATCH**
+- Geoengineering, Smart dust, 6G cellular (no change/ongoing)
+  - No new confirmed developments or Ohio/Michigan-specific deployments in last 24-48 hours; research/filings only.
+  - Sources: prior coverage.
+
+**ALL CLEAR / NO CHANGE**
+- Maumee River: no new spill, sewage, fish-kill or algae notice; Toledo Harbor dredging continues (USACE Sep-Dec); Swan Creek E. coli advisory still posted (carried).
+- Lake Erie: 2026 bloom ended (NOAA seasonal assessment SI 3.4 moderate); low activity lingered through Nov, no toxins at key sites. Sources: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/ .
+- Air: Good to moderate conditions expected (AQI typically good-moderate; PM2.5 main but low); no smoke, ozone, refinery-flaring, or violation notices; no outdoor mold count published. Sources: AirNow/NWS forecasts.
+- Fog: Patchy/river valley fog or mist possible amid cooler conditions (NWS: improves with clearing; no Dense Fog Advisory); high ~40°F range, low ~29°F. No active hazmat/smoke plume trapping beyond listed incidents. NWS forecasts.
+- Hazmat, gas leaks, rail, water mains/sewers (beyond carried/new MC Tank): No additional new incidents confirmed in last 24-48 hours.
+- Water/crops, invasive species, kids/poison control, clothing recalls: Nothing new found.
+- Recall checklist: Food/bev and meds/supplements = carried; children's products = carried; car seats/strollers = none; electronics battery = carried; appliances = carried; clothing = none. (Sections 1-6, 12-16, 22-24 quiet beyond carried; verified via Dec 8-9 searches: no new FDA/USDA/CPSC recalls, hazmat/gas leaks/rail/water issues, lawsuits, roadwork changes, DUI checkpoints, protests, clothing recalls, or Toyota notices in last 24-48 hours beyond listed/new incident.)
+
+**SKY**
+- Partly cloudy, cooler/windy conditions; no notable events (no eclipses, meteor peaks, aurora forecasts reaching northern Ohio, or bright planet events in next 7 days per NASA/NOAA). Visible conditions limited by clouds/wind. Sources: NWS Cleveland forecasts, NOAA Space Weather.
