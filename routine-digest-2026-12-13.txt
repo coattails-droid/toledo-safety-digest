@@ -1,0 +1,84 @@
+Toledo Daily Digest + Emerging Tech Watch - Sunday, December 13, 2026
+(Prepared by the Grok Bot routine. As of 7:30 AM ET the GitHub Actions workflow had not yet committed a digest-2026-12-13.txt.)
+
+SUMMARY
+- Action today: Measles is still active in Ohio (ODH: 496 cases as of Dec 12). Remaining NW Ohio exposure watches from the Defiance case end Mon Dec 14 (Bryan Lanes) and Tue Dec 15 (Dr. Hogan's office, Oakwood). Van Wert County now has 4 confirmed cases; a Mercer County school staff member is also confirmed.
+- New/updated: the Craig Memorial Bridge is closed after a hit-and-run crash until repairs are made. Rain turns to wet snow Monday afternoon (up to about 1 inch in Toledo). The TARTA/Ottawa River diesel cleanup continues.
+- No boil orders, shelter-in-place orders, rail incidents, Dense Fog Advisories or AMBER alerts found.
+
+MEASLES (top priority; active)
+- Ohio statewide (updated)
+  - ODH: 496 cases as of Dec 12 (495 in 33 of 88 counties on the Dec 10 update, up 39 in a week; more than 10 times 2025). First 2026 cases this week in Allen, Putnam and Williams counties.
+  - What to do: check MMR status. If exposed or symptomatic, stay home and call your provider BEFORE going in.
+  - Source: https://www.limaohio.com/top-stories/2026/12/11/van-wert-county-confirms-four-cases-of-measles/ ; https://www.dispatch.com/story/news/healthcare/2026/12/11/ohio-measles-outbreak-2026-total-cases-counties/93187691007/
+- Defiance County case (ongoing, confirmed Dec 1-2): high-school student, Defiance City Schools / Four County Career Center
+  - Open exposure sites (21-day watch ends):
+    - Bryan Lanes, Bryan (Williams Co.), Mon Nov 23, 3-9 p.m. (watch ends Mon Dec 14)
+    - Dr. Timothy Hogan's Office, Oakwood (Paulding Co.), Tue Nov 24, 9 a.m.-12:30 p.m. (watch ends Tue Dec 15)
+    - Ended: C&H Bowling Lanes, Defiance, Nov 20 (ended Dec 11) and Nov 21 (ended Dec 12).
+  - What to do: if you were there, complete the Defiance County Health Department's Measles Close Contact Investigation Form (https://forms.cloud.microsoft/r/4uaWdUPUgG). Watch for fever, cough, red/watery eyes, then rash; call ahead before visiting a provider.
+  - Source: https://www.wtol.com/article/news/health/measles-case-confirmed-defiance-county/512-076f6734-1dff-4577-a627-4ed8ba247fcf ; https://www.toledobuzz.com/2026/12/03/measles-case-confirmed-in-defiance-county-bowling-alleys-and-a-doctors-office-on-the-exposure-list/
+- Williams County (ongoing, Dec 10): unvaccinated adult, hospitalized; no public exposure sites identified. Source: https://thevillagereporter.com/williams-county-measles-case-confirmed-no-public-exposure-sites-found/
+- Van Wert County (updated, Dec 11): 4 confirmed, 3 suspected, 56 contacts; no public exposure-site list found. Allen, Putnam and Van Wert health departments urge symptomatic people to call ahead. Source: https://www.limaohio.com/top-stories/2026/12/11/van-wert-county-confirms-four-cases-of-measles/
+- Mercer County (new, reported Dec 12; west-central Ohio): confirmed case in a staff member at a Coldwater school. Source: https://todayinspringfield.com/local-news/editions/12-12-2026
+- Allen and Putnam counties (ongoing): one adult case each; no public exposure sites listed.
+- Dayton / Montgomery County (ongoing; outside NW Ohio): possible exposure at Miami Valley Hospital Berry Women's Center, Dec 3 (4:02 a.m.) to Dec 4 (6:40 a.m.); watch ends about Dec 25.
+- Lucas/Wood: no open exposure sites found.
+
+NEEDS ATTENTION
+- Ottawa River diesel spill from TARTA garage, 300 Phillips Ave, north Toledo (ongoing)
+  - EPA (Dec 9-11): about 750,000 gallons of diesel/water mix collected (mostly stormwater); two failed 10,000-gal underground tanks emptied and being removed for evaluation; sewer plugged; shoreline assessed for oil; boom remains. The Blade (Dec 12) reports the spill may be over but its effect on the river is a concern.
+  - What to do: avoid the river bank near the outfall and report any new sheen.
+  - Source: https://response.epa.gov/site/site_profile.aspx?site_id=17518 ; https://www.toledoblade.com/local/environment/2026/12/12/diesel-spill-may-be-over-but-sadness-over-what-it-could-mean-for-the-ottawa-rive/stories/20261212024 ; https://www.13abc.com/2026/12/10/watch-tarta-officials-give-first-briefing-since-diesel-tank-leak-began/
+- Craig Memorial Bridge closed (new, Dec 12)
+  - A hit-and-run vehicle damaged a bridge gate; the bridge stays closed until repairs are made, no reopening time given. Use alternate routes.
+  - Source: https://www.toledoblade.com/local/transportation/2026/12/12/craig-street-bridge-closes-until/stories/20261212103
+- MC Tank Transport, north Toledo (ongoing; release Oct 20-23): operations resumed (reported Dec 10); claims line 888-271-0577. Source: https://www.13abc.com/2026/12/10/mc-tank-transport-reopens-months-after-october-chemical-leak-toledo/
+
+WORTH KNOWING (TOLEDO)
+- Weather (updated): today overcast, mid-to-upper 40s, showers mainly southeast of the Maumee River. Monday: 0.5-1 inch of rain, changing to snow from about noon northwest, reaching I-75 by sunset; up to 1 inch slushy in Toledo through early Tuesday (2-3 inches near Hillsdale); watch for reduced visibility. Flurries Tuesday; light snow showers late Thursday. Source: https://www.13abc.com/2026/12/13/showers-southeast-today-rain-wet-flakes-monday-dans-first-alert-forecast-dec-13-2026/
+- Recall checklist (no new announcements verified since yesterday's digest; ongoing items below)
+  - Food and beverages (ongoing): San Francisco Herb Co. (Hanscomb & Marra) Yellow Dock Root (Salmonella, FDA Dec 11); Iyasa Holistics Organic Neem Leaf Powder lot 25247; Nuwati Herbals Toxaway Tea; Post Consumer Brands berry cereals ("PC"/"PD" best-by codes; 1-800-431-7678); Zenith Foods Bakreu Dried Taranka with Caviar; Rabbit Creek Butterscotch Cookie Mix (undeclared peanut, 96 units). Lot codes: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-13.txt . Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+  - Medications and supplements (ongoing): Gland Pharma phytonadione injectable ampuls; Golden State Ibuprofen 800 mg lot GS069303.
+  - Children's toys and products (ongoing, CPSC): SHEIN magnetic fidget balls (833-853-8668); "I Spy a Fly!" board books (choking); LED finger lights (button batteries); T-Shirt Guys squishy toys; BRIGHTZ StreamerBrightz bike tassels (877-373-9156); FIODAY kids helmets; Harppa convertible high chairs (expanded); 509/Polaris youth helmets (lead). Stop use; follow refund steps. Source: https://www.cpsc.gov/Recalls
+  - Car seats and strollers: nothing new found (NHTSA investigation PE26-005 on Doona carry handles remains open).
+  - Electronics with battery/fire risk (ongoing): HALO Lipstick Power Banks (about 101,270; fire; 800-241-0275).
+  - Household appliances (ongoing): Nutribullet 600/900 blenders (about 31.5 million); Quince electric salt/pepper mills (burn/fire, Dec 10); Capital Brands item with over 1,350 incident reports (Dec 10, see CPSC); Coleman camping stoves. Source: https://www.cpsc.gov/Recalls
+  - Clothing (ongoing): Qpancy children's pajama sets (flammability). Nothing new.
+- Toyota/Lexus (ongoing; no new campaign found)
+  - Tundra 2022-2023, 2025-2026 (26V750; 62,490): camshaft can crack and stall the engine; free fix, letters from Dec 28.
+  - Takata front-passenger inflators (26V748; 314,029; Toyota 26TB25/26TA25, Lexus 26LB11/26LA11) in 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, 2016-2017 4Runner: can rupture; free replacement.
+  - Lexus NX 2022-2024 (26V687; 68,356): display software update.
+  - No do-not-drive notice. Check your VIN at nhtsa.gov/recalls or toyota.com/recall. Source: https://pressroom.toyota.com/toyota-recalls-certain-model-year-2022-2023-and-2025-2026-toyota-tundra-vehicles/
+- Missing persons (ongoing; no new official alert found)
+  - Sarah Marie Rayford, 17, Toledo, missing since Nov 29: Black female, 5'7", 242 lbs, black hair. Toledo Police 419-255-8443. Source: https://www.ohioattorneygeneral.gov/Files/Law-Enforcement/Investigator/Ohio-Missing-Persons/Missing-Children/Rayford-6
+  - A'Maya Belmon-Jones, 17 (missing since Oct 31); same number; NCMEC 1-800-843-5678.
+  - Found: an 87-year-old man reported missing Dec 1 was located by Toledo police with a drone (13abc, Dec 9).
+  - No active AMBER or endangered alert for the area. (An Endangered Missing Adult Alert for an Ottawa County man was issued around Dec 1; status not confirmed.)
+- Roadwork
+  - Laskey Rd closed at Harvest Ln Mon-Tue Dec 14-15 for water line work. Source: https://lakeerieinquiry.org/local-and-metro/2026-12-12-water-line-work-closes-laskey-harvest-two
+  - Summit Street (Cherry to Bush, Vistula) road-diet restriping, possibly into Sunday. Ongoing: Madison Ave block utility work, US-23 southbound nightly lane closures, Ohio Turnpike Maumee River bridge work. Check OHGO.
+- Lawsuits (ongoing): at least nine MC Tank-related suits; attorneys seeking consolidation; none certified.
+- Other local items (ongoing): Johns Manville strike in Waterville; Maumee Kroger (Reynolds Rd) closed after Dec 6 fire; Toledo budget/revenue shortfall debate (Blade editorial Dec 12); I-475 widening now $273.8M.
+
+EMERGING TECH WATCH
+- 6G cellular (ongoing)
+  - NTIA designated 275 MHz of the 7 GHz band for commercial licensed use (Dec 10); FCC proposed auctioning it (Dec 11) and plans a 6G listening tour in 2027. 3GPP RAN#114/SA#114 6G architecture work reported. No Toledo/Ohio/Michigan deployment news found.
+  - Source: https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president ; https://www.mobileworldlive.com/5g/fcc-sets-stage-for-us-6g-push/ ; https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/
+- Geoengineering (ongoing)
+  - Solar Geoengineering Research Governance Platform shared updates and an open charter for public comment (Dec 10), moving toward 2027 implementation; SRM360 year in review (Dec 10); FT (Dec 5) on governments split between research and bans. No Ohio/Michigan action found.
+  - Source: https://www.sgrg.org/news-and-updates/sgrg-implementation-and-participation ; https://srm360.org/perspective/srm-in-2026-a-year-in-review/
+- Smart dust: no new confirmed development (search returned only ordinary dust/particulate sensors, not smart-dust research).
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no new spill, overflow, fish-kill or advisory found; Toledo Harbor dredging continues. (The Ottawa River spill is listed above.)
+- Lake Erie: bloom season over; no new notice found.
+- Air: no smoke, ozone, flaring or violation notice found; no outdoor mold count published.
+- Fog: no Dense Fog Advisory found; overcast this morning with SW wind near 12 mph. Rain/wet snow Monday may reduce visibility. No active airborne plume that fog or an inversion would trap (the TARTA diesel is a liquid spill).
+- Water/boil advisories, water mains, gas leaks, rail, kids/Poison Control (1-800-222-1222), invasive species, DUI checkpoints (none announced for the next 7 days found), protests (none new found), AMBER alerts: nothing new found.
+
+SKY
+- Geminids peak overnight Sun Dec 13 into Mon Dec 14, best about 11:50 p.m.-6:50 a.m. ET with the thin crescent moon set; naked eye. Clouds and rain are forecast across the Ohio Valley/Great Lakes Sunday night, so viewing is likely poor in Toledo. Moon near Saturn Dec 17-18. No strong aurora forecast.
+- Sources: https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
+
+Full file: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-13.txt
