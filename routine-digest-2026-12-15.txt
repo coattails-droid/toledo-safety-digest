@@ -1,0 +1,57 @@
+Toledo Daily Digest + Emerging Tech Watch - Tuesday, December 15, 2026
+
+SUMMARY
+- Measles remains the top item: Ohio reports 495 cases, 50 hospitalizations, 34 counties, and its first measles death since at least 1982 (unvaccinated 17-year-old, Wayne County). The TARTA/Ottawa River diesel spill cleanup continues. Snow and mist today; visibility is reduced at times. No Dense Fog Advisory found.
+- Full file: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-15.txt
+
+MEASLES (TOP PRIORITY, active)
+- Ohio statewide (updated; Gov. DeWine and ODH news conference Dec 14)
+  - 495 cases, 50 hospitalizations, 34 counties (ODH via Governor's release); tracker sites show ~496. First measles-associated death of an Ohio resident since at least 1982: unvaccinated 17-year-old, Wayne County.
+  - What to do: check MMR status; if exposed or symptomatic, call your provider before visiting; watch for symptoms 21 days after exposure.
+  - Source: https://governor.ohio.gov/media/news-and-media/governor-dewine-emphasizes-measles-threat-in-ohio-encourage-vaccination ; https://odh.ohio.gov/media-center/odh-news-releases/measles-death-121326
+- NW Ohio exposure sites (ongoing; Defiance/Williams County case confirmed Dec 1)
+  - C&H Bowling Lanes, Defiance: Fri Nov 20 3:30-7:30 p.m. and Sat Nov 21 10 a.m.-2 p.m.; Bryan Lanes, Bryan: Mon Nov 23 3-9 p.m.; Dr. Timothy Hogan's Office, Oakwood: Tue Nov 24 9 a.m.-12:30 p.m. The 21-day watch windows for these ended by about Dec 15 (Nov 24 + 21 = Dec 15); they are dropped after today.
+  - No new Lucas/Wood County public exposure sites found today.
+  - Source: https://www.wtol.com/article/news/health/measles-case-confirmed-defiance-county/512-076f6734-1dff-4577-a627-4ed8ba247fcf
+
+NEEDS ATTENTION
+- Ottawa River / TARTA diesel spill (ongoing/updated; origin ~Dec 3, 300 Phillips Ave)
+  - About 750,000 gallons of diesel/water mix collected (mostly stormwater), 161 cubic yards of soil, 50 cubic yards debris and 50 cubic yards concrete removed. Two underground tanks emptied and removal began Dec 9; sewer segments being removed; plugs in sewer; booms on river; shoreline assessment under way. EPA is transitioning oversight to Ohio EPA.
+  - What to do: avoid the affected shoreline; follow EPA/City/TARTA updates.
+  - Source: https://response.epa.gov/site/site_profile.aspx?site_id=17518 ; https://www.toledobuzz.com/2026/12/11/epa-says-750000-gallons-of-
+- Missing children, Toledo (Ohio AG alerts; per the AG listing, still shown; status not re-verified)
+  - Daryea M. Emery, 16, Black female, 5'5", 200 lbs, black hair, missing since 11/30/2026. Magdalana Lou Cornelison, 17, white female, 5'4", 120 lbs, brown hair, hazel eyes, missing since 11/30/2026. Sarah Marie Rayford, 17, Black female, 5'7", 242 lbs, black hair, brown eyes, missing since 11/29/2026.
+  - What to do: if you have information, call Toledo Police or 911; see the listing for each agency's tip number.
+  - Source: https://www.ohioattorneygeneral.gov/Law-Enforcement/Local-Law-Enforcement/Ohio-Missing-Persons/Missing-Persons-Alerts
+
+WORTH KNOWING (TOLEDO)
+- Roadwork / water line (ongoing): Laskey Rd closed at Harvest Ln Dec 14-15 for Toledo water-line work (detour Talmadge, Monroe, Sylvania, Secor); Alexis Rd at Harvest one lane each way Wed-Fri. Source: https://lakeerieinquiry.org/local-and-metro/2026-12-12-water-line-work-closes-laskey-harvest-two
+- Hit-and-runs: pedestrian seriously injured in East Toledo and on Front St. (reported Dec 15). Source: https://www.toledoblade.com/local/police-fire/2026/12/15/man-injured-in-east-toledo-hit-and-run/stories/20261214106
+- SUV hit a Toledo mosque on Nebraska Ave; neighbors raise speeding concerns. Source: https://www.13abc.com/2026/12/15/neighbors-worry-about-speeding-crashes-nebraska-avenue-after-suv-hits-toledo-mosque/
+- Stellantis will idle both Toledo plants for weeks in Q1 (Daily Toledo). Source: https://dailytoledo.com/
+- Gas leak: Brierheath Ave indoor leak Dec 8, inactive, no new gas incidents found.
+- Lawsuits: MC Tank Terminal (Oct glycidyl methacrylate release) class actions still pending (ongoing).
+
+RECALL CHECKLIST (Dec 14-15)
+- Food and beverages (FDA/USDA): Rize of Hope products recalled for undeclared milk (FDA, announced Dec 14); check FDA recall page for lot details. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+- Medications and supplements (FDA): no new item found for NW Ohio beyond FDA's daily list; B. Braun B3 low-volume bloodlines (medical device, blood leakage) recalled nationwide. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+- Clothing and footwear: no new US recall confirmed today (UK/Australia notices only, e.g., Stoney Creek Kids Towel Hoodie, JoJo Maman Bebe floral jacket; not US sales).
+- Toyota/Lexus: no new campaign found today. Recent: front passenger airbag inflator recall (~314,000 vehicles, announced Nov 12, NHTSA 26V748); Lexus NX 2022-2024 meter display (26V687). Check a VIN at toyota.com/recall or nhtsa.gov/recalls.
+- Children's products/toys and car seats/strollers (CPSC/NHTSA), electronics with battery/fire risk, household appliances: nothing new for Toledo found.
+
+EMERGING TECH WATCH
+- Geoengineering (updated): SGRG governance platform shared updates Dec 10 and moves toward implementation in 2027; Alaska borough enacted possibly the first local ordinance regulating geoengineering experiments (Oct); report that solar geoengineering firms lobby governments for funding (Dec 15). Source: https://www.resilience.org/stories/2026-12-15/solar-geoengineering-firms-are-lobbying-governments-to-pay-for-risky-climate-altering-measures
+- 6G (updated): 3GPP RAN Chair pushed a simplified 5G-to-6G migration for Release 21; operators and vendors disagree (Verizon CTO supportive). FCC proposed auctioning 275 MHz of 7 GHz band for 6G. Ericsson demonstrated cmWave mobility on a 6G testbed. Source: https://the-mobile-network.com/2026/12/ ; Light Reading Dec 14
+- Smart dust: no significant development; only commercial particulate-matter sensors and hobby items.
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no new spill, overflow, fish kill or advisory found; Toledo Harbor dredging continues (Ottawa River spill is above).
+- Lake Erie: no new notice found; bloom season over.
+- Air: no smoke, ozone or air-quality notice found.
+- Fog: no Dense Fog Advisory found. NWS: snow this morning, Toledo Executive Airport 4-mile visibility in light snow/mist, NW wind 15 mph; Toledo Express reported 10 miles at ~3:52 a.m. EST. No airborne plume active, so no fog/inversion trapping concern.
+- Water/boil advisories, water main breaks, rail, hazmat (new), kids/Poison Control 1-800-222-1222, invasive species, DUI checkpoints, protests, AMBER alerts: nothing new found.
+
+SKY
+- Saturn is in the evening sky; Vesta passes near it tonight (binoculars, if clear). Venus, Jupiter and Mars rise before dawn. Geminids have passed. Snow/cloud today; thin crescent Moon near Saturn Dec 17-18 if skies clear. Source: https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026/
+
+Full file: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-15.txt
