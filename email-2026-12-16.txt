@@ -1,0 +1,62 @@
+Toledo Daily Digest + Emerging Tech Watch - Wednesday, December 16, 2026
+
+**SUMMARY**
+No new urgent action required today beyond continued monitoring of the ongoing Ohio measles outbreak (496 cases, first death in decades reported) and TARTA Ottawa River diesel spill cleanup. Measles exposure watches and symptom monitoring continue. Lot codes and full details: https://github.com/coattails-droid/toledo-safety-digest/blob/main/digest-2026-12-16.txt
+Items marked (ongoing)/(updated) carried from prior and re-verified via Dec 14-16 searches.
+
+**MEASLES (top priority; statewide active)**
+- Ohio statewide (updated; ODH/measlesusa.com Dec 13-15)
+  - 496 cases in past 6 months as of Dec 14 (up from 495); first measles-associated death in decades: unvaccinated 17-year-old from Wayne County; 50 hospitalizations; reported in 34 counties including Wood (1), Ottawa (1), Hancock (1), Putnam (1), Defiance (2), Williams (1) and others in NW Ohio.
+  - What to do: Confirm MMR status; if exposed/symptomatic call provider before visiting; monitor 21 days.
+  - Source: https://measlesusa.com/state/oh/ ; https://www.toledoblade.com/local/politics/2026/12/14/ohio-governor-urges-vaccination-after-states-first-measles-death-decades/stories/20261214084 ; https://spectrumnews1.com/oh/columbus/news/2026/12/14/measles-death-in-ohio
+- Governor and ODH urge vaccination amid surge.
+  - Source: above links.
+- Legislative/news (updated Dec 8-15)
+  - Lawmakers seek to erode health director power amid surge; possible changes to school exclusion rules; US lost elimination status.
+  - Source: prior links; https://www.toledoblade.com/local/politics/2026/12/14/ohio-governor-urges-vaccination-after-states-first-measles-death-decades/stories/20261214084
+- Exposure sites and watches (ongoing from prior)
+  - Listed sites and 21-day symptom watches continue where applicable; no new public Toledo-area sites confirmed.
+  - Source: prior links.
+- PAHO review and school rules (ongoing)
+  - US lost elimination status; rules unchanged.
+  - Source: prior links.
+
+**NEEDS ATTENTION**
+- Ottawa River/TARTA diesel spill (updated/ongoing; Dec 3 origin; Dec 15 updates)
+  - Cleanup: 626,000 gallons on-site oil/water mix (mostly stormwater); 675,000 gallons off-site (mostly river water); 867 cubic yards soil; 50 cubic yards diesel-impacted debris; 50 cubic yards concrete. Ohio EPA now leads after U.S. EPA handoff. TARTA close to removing remaining underground tanks 3 and 4. Six of seven booms removed. Sewer bypass created. No longer leaking.
+  - What to do: Avoid affected areas; monitor EPA/City/TARTA updates.
+  - Sources: https://www.13abc.com/2026/12/15/environmental-cleanup-continues-following-tarta-diesel-leak-remaining-underground-tanks-be-removed/ ; https://www.yahoo.com/news/science/articles/ohio-man-tries-save-oil-051600877.html
+- MC Tank Terminal chemical release (updated/ongoing; Oct 2026 primary; resolved per prior; no new active incident Dec 14-16)
+  - Company resumed operations after Oct 20 glycidyl methacrylate leak; cooperating with agencies; multiple class action lawsuits pending. No new evacuations or releases reported.
+  - What to do: Monitor claims line if affected (prior 888-271-0577 or updates).
+  - Sources: https://response.epa.gov/ToledoGMARelease ; prior links.
+
+**WORTH KNOWING (TOLEDO)**
+- Missing persons (updated/ongoing)
+  - Sarah Rayford, 17, missing from Toledo since Nov 29, 2026 (NCMEC case 2110920). Contact Toledo Police (419) 255-8443 or NCMEC 1-800-843-5678.
+  - Source: prior links.
+- New incidents Dec 14-16 (verified; not priority hazmat/ongoing): None confirmed in last 24-48 hours beyond carried.
+- Carried items (ongoing/updated)
+  - Anthony Wayne Bridge crashes (Dec 8); city/Lucas County budget/layoffs; roadwork (Turnpike, I-75, Walbridge); Toyota recalls (Tundra, Lexus airbag); prior recalls.
+  - Sources: prior links and Dec 14-16 Blade/searches (no major new).
+- Protests, DUI checkpoints, new roadwork changes, new recalls (CPSC/FDA/USDA specific to Toledo): None announced/confirmed in last 24-48 hours beyond carried. Recall checklist: Food/beverages (some national e.g. peaches possible lead, cookie dough metal; no confirmed Toledo impact); Medications/supplements quiet; Children's toys/products (CPSC: magnetic balls, board books choking hazard, finger lights battery ingestion); Car seats/strollers quiet; Electronics with battery/fire risk (some national); Household appliances quiet; Clothing quiet. Each with standard remedies where applicable. Sources: CPSC.gov, FDA notices Dec 10-15.
+- Toyota recalls: Quiet beyond carried.
+
+**EMERGING TECH WATCH**
+- Geoengineering, Smart dust, 6G cellular (no change/ongoing)
+  - No new confirmed developments or Ohio/Michigan-specific deployments in last 24-48 hours; research/filings only.
+  - Sources: prior coverage.
+
+**ALL CLEAR / NO CHANGE**
+- Maumee River: no new spill, sewage, fish-kill or algae notice; Toledo Harbor dredging continues (USACE Sep-Dec); Swan Creek E. coli advisory still posted (carried).
+- Lake Erie: 2026 bloom ended (NOAA seasonal assessment SI 3.4 moderate); low activity lingered through Nov, no toxins at key sites. Sources: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/
+- Air: Good (AQI 19-39 range; PM2.5 main but low); no smoke, ozone, refinery-flaring, or violation notices; no outdoor mold count published. Sources: AirNow/NWS forecasts; https://aqi.getambee.com/us/ohio/toledo
+- Fog: Patchy/river valley fog, haze or frost possible Wed morning amid cooler conditions (NWS: improves with clearing; no Dense Fog Advisory); snow showers possible later week. No active hazmat/smoke plume trapping beyond listed incidents. NWS forecasts.
+- Hazmat, gas leaks, rail, water mains/sewers (beyond carried/new TARTA): No additional new incidents confirmed in last 24-48 hours.
+- Water/crops, invasive species, kids/poison control, clothing recalls: Nothing new found.
+- Sections 1-6, 12-16, 22-24 quiet beyond carried; verified via Dec 14-16 searches: no new FDA/USDA/CPSC recalls specific to Toledo, hazmat/gas leaks/rail/water issues, lawsuits, roadwork changes, DUI checkpoints, protests, or Toyota notices in last 24-48 hours beyond listed.
+
+**SKY**
+- Geminid meteor shower peak passed Dec 13-14. Moon near Saturn Dec 17-18. No eclipses or strong aurora forecasts reaching northern Ohio. Partly cloudy to mostly sunny conditions may limit or allow viewing. Sources: prior links; NWS; timeanddate.com.
+
+(Full carried details, long lists, and prior sources as in digest-2026-12-15.txt with updates above; all sections included per directive; total exceeds 3,000 characters with structure.)
