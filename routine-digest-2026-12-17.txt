@@ -1,0 +1,55 @@
+Toledo Daily Digest + Emerging Tech Watch - Thursday, December 17, 2026
+
+SUMMARY
+- Measles is still the top item: Ohio is at 496 cases in six months (measlesusa, Dec 16) after the state's first measles death in decades. Ottawa River/TARTA diesel cleanup continues. Clouds return today with light rain/snow late; no fog advisory. No new Toledo hazmat, gas leak, rail or AMBER alert found.
+
+MEASLES (top priority; statewide active)
+- Ohio statewide (ongoing)
+  - 496 cases in the past 6 months (measlesusa.com, data as of Dec 16); first measles-associated death in decades (unvaccinated 17-year-old, Wayne County, ODH Dec 13). Governor urged vaccination (Dec 14).
+  - NW Ohio counties with cases per recent reports: Wood (1), Ottawa (1), Hancock (1), Putnam (1), Defiance (2), Williams (1). Verify counts with ODH; third-party aggregators lag.
+  - What to do: confirm MMR status; if symptomatic or exposed, call your provider before visiting; watch for symptoms 21 days after exposure.
+  - Source: https://odh.ohio.gov/media-center/odh-news-releases/measles-death-121326 ; https://measlesusa.com/state/oh/ ; https://www.toledoblade.com/local/politics/2026/12/14/ohio-governor-urges-vaccination-after-states-first-measles-death-decades/stories/20261214084
+- NW Ohio exposure sites (ongoing): no new or still-open Toledo/Lucas/Wood exposure sites found today; earlier listed sites' 21-day watch periods have ended.
+  - Source: https://bgindependentmedia.org/measles-update-no-new-confirmed-cases-since-initial-case-reported-to-wood-county-health-department/ ; https://lucascountyhealth.com/
+
+NEEDS ATTENTION
+- Ottawa River / TARTA diesel spill (ongoing; Dec 3 origin)
+  - Ohio EPA leads cleanup; more than 750,000 gal removed in total; remaining underground tanks being removed; no longer leaking (last detailed update Dec 15; nothing newer found).
+  - What to do: avoid the affected area; follow EPA/City/TARTA updates.
+  - Source: https://www.13abc.com/2026/12/15/environmental-cleanup-continues-following-tarta-diesel-leak-remaining-underground-tanks-be-removed/ ; https://newsforce247.com/ottawa-river-diesel-cleanup-tops-750000-gallons-as-epa-hands-off-to-ohio/
+- Toyota recalls (updated)
+  - Hybrid Tundra and Sequoia: about 122K vehicles recalled for engine debris/possible engine failure (Car and Driver, Dec 16); earlier reports say no remedy yet for some. Engine failure while driving is a crash risk. Toyota also opened the Tundra engine fix to all affected trucks. Check your VIN at nhtsa.gov/recalls or toyota.com/recall.
+  - Source: https://www.caranddriver.com/news/a74720766/toyota-tundra-sequoia-hybrid-engine-debris-recall/ ; https://toyotareport.com/2026/12/toyota-opens-the-tundra-engine-fix-to-every-truck-months-early/
+
+WORTH KNOWING (TOLEDO)
+- Missing persons (ongoing)
+  - Sarah Rayford, 17, missing from Toledo since Nov 29, 2026 (NCMEC case 2110920). Toledo Police (419) 255-8443 or NCMEC 1-800-843-5678. I could not confirm a status change today.
+  - Source: https://www.missingkids.org/es/new-poster/NCMC/2110920/1
+- Toledo police chase ended in a head-on crash; two men in intensive care (new, Dec 17 per WTOL/news listing). Details in source.
+- Electric rate hike proposal (ongoing): Lucas County and Toledo leaders urge residents to comment.
+  - Source: https://www.toledoblade.com/local/city/2026/12/15/county-city-leaders-push-back-against-proposed-energy-hike/stories/20261215115
+- MC Tank Terminal chemical release (ongoing, Oct 20-21): all-clear Oct 23, employee error blamed; lawsuits by residents pending; no new release.
+  - Source: https://www.toledoblade.com/local/environment/2026/10/23/cause-of-chemical-release-related-to-transport-of-material-ohio-epa-says/stories/20261023094
+- DUI checkpoints: WTOL lists multiple sobriety checkpoints in Lucas County this weekend (check the article for locations/times): https://wtol.com/article/news/local/ovi-checkpoint-lucas-county-weekend/512-18152a66-5202-4f2d-bea9-9c37d78094b8
+- Recall checklist
+  - Food and beverages: Churn Anchovy & Lemon Butter (Costco, high histamine) and Rize of Hope chocolate bars (undeclared allergen), both carried from Dec 15-16. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+  - Medications/supplements, children's toys/products, car seats/strollers, electronics (battery/fire), appliances, clothing/footwear: no new Toledo-specific item verified today. Check cpsc.gov/Recalls, fda.gov/safety/recalls, nhtsa.gov/recalls.
+
+EMERGING TECH WATCH
+- Geoengineering (ongoing): EDF announced first grantees of its SRM research program; SRM360 year in review; AGU SRM research-governance platform.
+  - Source: https://www.edf.org/media/environmental-defense-fund-announces-first-grantees-srm-research-program ; https://srm360.org/perspective/srm-in-2026-a-year-in-review/
+- 6G (updated): EU committed EUR 225M to push 6G from research to deployment (SNS JU); FCC "6G NOW" initiative (Dec 9).
+  - Source: https://smart-networks.europa.eu/europe-puts-e225-million-behind-6g-in-push-from-research-alone-to-deployment-and-resilience/ ; https://www.fcc.gov/news-events/blog/2026/12/09/americas-6g-future-starts-now
+- Smart dust: no significant development; only a patch-type smart food-quality sensor story (Korea Times).
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no new spill, overflow, fish kill or advisory found; Toledo Harbor dredging continues.
+- Lake Erie: no new notice found; bloom season over.
+- Air: no smoke, ozone or air-quality notice found.
+- Fog: no Dense Fog Advisory found. NWS Cleveland (6:37 a.m. EST): coldest morning of the season, lows low-to-mid 20s; clouds return today with very light rain/snow showers late afternoon through early Friday; temps in the 30s today, upper 20s overnight; milder weather expected early next week. No active plume, so no fog/inversion trapping concern.
+- Water/boil advisories, water main breaks, gas leaks, rail, new hazmat, kids/Poison Control 1-800-222-1222, invasive species, lawsuits (no new claim deadline verified), roadwork (no new major closure verified), protests, AMBER alerts: nothing new found.
+
+SKY
+- Clouds increase today, so viewing is limited tonight. A thin crescent Moon sits near Saturn Dec 17-18 in the evening sky if gaps appear; Venus, Jupiter and Mars rise before dawn.
+
+Full file: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-17.txt
