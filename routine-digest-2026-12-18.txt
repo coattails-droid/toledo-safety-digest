@@ -1,0 +1,103 @@
+Toledo Daily Digest + Emerging Tech Watch - Friday, December 18, 2026
+
+SUMMARY
+- Measles is still the top item: Ohio's 2026 total is now 560 cases in 38 counties (ODH dashboard, updated Dec 17), up 65 in the past week. The Mercer County exposure list (16 sites in five western Ohio counties, Dec 6-11) is still inside its 21-day watch. A chemical release at Betco in Bowling Green Thursday night sent two workers to the hospital; officials said it was not a threat to the public. No new MC Tank release happened Dec 16-18 (see check below). No Dense Fog Advisory and no AMBER alert found.
+
+MEASLES (top priority; statewide active)
+- Ohio statewide (updated)
+  - ODH dashboard, updated Dec 17: 560 cases in 38 of 88 Ohio counties so far in 2026. Ohio added 65 cases in the past week, up from 39 the week before. (Yesterday's figure of 496 was measlesusa's "past 6 months" count, a different measure; measlesusa still shows 496 as of Dec 16.)
+  - Four counties reported first cases this past week: Hardin, Logan, Noble and Richland. Biggest weekly increases: Medina and Wayne (20 each), Ashtabula (12).
+  - First Ohio measles death in over 40 years: unvaccinated 17-year-old, Wayne County (ODH, Dec 13).
+  - Other news: a House committee advanced a resolution to strike the state school rule that keeps students without proof of two MMR shots out of class after a measles case (WLWT, Dec 17). About 80-86 people in southwest Ohio are quarantined after a Dayton maternity-center exposure (Spectrum, Dec 17). Michigan's chief medical executive issued a standing recommendation for early MMR doses for at-risk infants (Dec 17).
+  - NW Ohio counties with 2026 cases (ODH list via Dispatch): Wood 1, Ottawa 1, Hancock 1, Putnam 1, Defiance 2, Williams 1, Paulding 1, Van Wert 4, Allen 1, Mercer 16, Hardin 1. Lucas County is not on the list.
+  - What to do: confirm MMR status; if symptomatic or exposed, call your provider before visiting; watch for symptoms for 21 days after exposure.
+  - Source: https://www.dispatch.com/story/news/healthcare/2026/12/18/ohio-measles-outbreak-2026-total-cases-counties-first-death/93291873007/ ; https://www.wlwt.com/article/ohio-school-measles-rule-change-outbreak/74736941 ; https://spectrumnews1.com/oh/columbus/news/2026/12/17/over-80-ohioans-quarantined-following-measles-exposure ; https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/12/17/mmr-rec ; https://measlesusa.com/state/oh/ ; https://odh.ohio.gov/media-center/odh-news-releases/measles-death-121326
+- NW Ohio / western Ohio exposure sites (ongoing): Mercer County Health District list, released Dec 15, for a case confirmed Dec 14. No newer NW Ohio list found. Each site below is still inside its 21-day watch.
+  - Sunday, Dec 6: Holy Trinity Church, Coldwater (Mass), 10:00am-1:30pm; Coldwater Bowling Alley, 5:00-8:30pm. Watch ends Dec 27.
+  - Monday, Dec 7: Osgood Bank in Osgood, 8:30-10:30am; Mercer Savings Bank on Market St in Celina, 2:30-5:30pm. Watch ends Dec 28.
+  - Tuesday, Dec 8: Knights of Columbus, St. Henry, 6:30pm-Midnight; Toyota dealership in Lima, 9am-12:30pm; Superior Credit Union on Elida Rd, 10:30-1pm; Union Bank Bellefontaine Ave, 2pm-5:30pm. Watch ends Dec 29.
+  - Wednesday, Dec 9: Coldwater American Legion, 6:30pm-Midnight; Superior Credit Union Cable Rd, 9:30am-noon; Union Bank Ottawa, 12:45-3pm; Union Bank Bellefontaine Ave, 2:30-6pm. Watch ends Dec 30.
+  - Thursday, Dec 10: First Financial Bank Havemann Rd Celina, 3-6pm; First Financial Bank Van Wert, 9am-noon. Watch ends Dec 31.
+  - Friday, Dec 11: UPS Hub in Lima, 9:30am-noon; Osgood Bank Osgood, 10:30am-1:30pm. Watch ends Jan 1, 2027.
+  - What to do: if you were at one of these places in the listed window, complete the Measles Exposure Self Assessment questionnaire at https://mchdohio.org/measles/ (MCHD asks people not to call just to report exposure). Watch for fever, rash, cough, runny nose or red/watery eyes; if symptoms appear, stay home and call ahead before visiting any provider. MCHD: (419) 586-3251.
+  - Source: https://mchdohio.org/press-release-public-measles-exposure-locations-12-15/
+- Lucas and Wood counties (ongoing): no new Toledo/Lucas/Wood exposure sites found. Wood County Health Department's latest posted measles release is dated Sept 30, 2026. Monroe County, MI page (updated November 2026): no cases or public exposure sites.
+  - Source: https://woodcountyhealth.org/measles-press-release/ ; https://lucascountyhealth.com/ ; https://www.co.monroe.mi.us/943/Measles
+
+NEEDS ATTENTION
+- Ottawa River / TARTA diesel spill (ongoing; Dec 3 origin)
+  - Ohio EPA now leads cleanup. Final U.S. EPA status: 626,000 gal oil/water mix collected on TARTA's site, 675,000 gal from the river, 867 cubic yards of soil. Tanks 3 and 4 (which hold double the diesel of leaking tanks 1 and 2) are to be removed. 6 of 7 booms removed; one remains near the sewer connected to the TARTA property. TARTA CEO says more updates expected in the next week or so. WTOL (Dec 18) headline: cleanup expected to cost millions (article not readable today).
+  - What to do: avoid the affected area; follow Ohio EPA/City/TARTA updates.
+  - Source: https://www.13abc.com/2026/12/18/tarta-now-working-with-state-environmental-monitors-diesel-leak/ ; https://www.13abc.com/2026/12/15/environmental-cleanup-continues-following-tarta-diesel-leak-remaining-underground-tanks-be-removed/
+- Toyota recalls (ongoing)
+  - Two recalls announced Dec 15, about 147,000 vehicles total:
+    - Machining debris: about 122,000 model year 2022-2024 (and a small number of 2025) Tundra Hybrid and Sequoia. Debris may not have been cleared from the engine. Remedy still being developed for hybrids. NHTSA campaign number not found in NHTSA's lookup today.
+    - Camshaft: about 25,000 model year 2025-2026 Tundra Hybrid and Sequoia; about 300 affected camshafts from one supplier lot could snap. Dealer inspects and replaces free if affected. NHTSA lists a camshaft recall 26V750 (reported Nov 12) covering 62,490 Tundra 2022-2023 and 2025-2026; it may be related but I could not confirm it is the same recall.
+  - Risk: engine stall and loss of drive power; if stopped on a highway, higher crash risk. No do-not-drive or park-outside warning found.
+  - Other open Toyota/Lexus recalls (carried from Dec 15): front passenger airbag inflator recall, about 314,000 Toyota/Lexus vehicles, NHTSA 26V748 (reported Nov 12; owner letters start Dec 28); Lexus NX 2022-2024 instrument-cluster display, NHTSA 26V687 (reported Oct 20).
+  - Notification: owners notified by mid-February 2027. Check your VIN at nhtsa.gov/recalls or toyota.com/recall. Toyota: 1-800-331-4331.
+  - Source: https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-hybrid-and-sequoia-vehicles/ ; https://www.foxbusiness.com/economy/toyota-issues-recalls-147000-trucks-suvs-over-engine-stalling-defects
+
+WORTH KNOWING (TOLEDO)
+- Chemical release at Betco, Bowling Green (new, Dec 17)
+  - About 9:30 p.m. Thursday, first responders went to Betco, a chemical manufacturer in the 400 block off Vancamp Road, Bowling Green (Wood County). A trash compactor was releasing a chemical inside the building and outside. Two workers were taken to the hospital; conditions unknown. Officials said the release is not a threat to the public. The chemical was not named, and it was unclear how much was released or whether it was fully contained.
+  - What to do: no public action announced; avoid the area if asked.
+  - Source: https://www.whio.com/news/local/chemical-release-betco-sends-2-workers-hospital/EK2IXHPTO5DSTDL2CO4JIGRKLE/ ; https://www.wtol.com/article/news/local/2-workers-taken-to-hospital-in-unknown-conditions-after-chemical-release-at-bowling-green-chemical-manufacturer-betco/512-2a7e7164-aeb8-4121-9a96-e742ce724d8e
+- MC Tank Terminal check (workflow correction)
+  - The GitHub Actions Dec 17 digest reported a "new" Dec 16-17 MC Tank Terminal glycidyl methacrylate release with a 1-mile evacuation, citing only a 1027espn "daypop" page. That page is dated October 22, 2026, and describes the Oct 20-21 incident (late Tuesday; 1-mile evacuation; 3-mile shelter-in-place). Searches of Toledo Blade, WTOL, 13abc, City of Toledo and news feeds for Dec 16-18 found no new MC Tank release. A KOMO headline dated Dec 17 matches the October national story. Conclusion: no MC Tank release Dec 16-18, 2026 was found; treat the workflow item as a recycled October story.
+  - October incident (ongoing background): all-clear Oct 23; employee error blamed; resident lawsuits pending.
+  - Source: https://www.1027espn.com/news-daypop/hazardous-material-leak-after-explosion-of-chemical-tank-in-toledo-ohio-prompts-evacuations-shelter-in-place-orders/ ; https://www.toledoblade.com/local/environment/2026/10/23/cause-of-chemical-release-related-to-transport-of-material-ohio-epa-says/stories/20261023094 ; https://toledo.oh.gov/news/2026/10/22/hazmat-evacuation-in-north-toledo
+- Missing persons (ongoing)
+  - Sarah Rayford, 17, missing from Toledo since Nov 29, 2026 (NCMEC case 2110920). Her NCMEC poster is still active today. No official report that she was found. Toledo Police (419) 255-8443 or NCMEC 1-800-843-5678.
+  - Other: NewsBreak scanner-style posts mention missing juveniles in Toledo Dec 16-18, but no official police request or alert was found, so they are not listed.
+  - Source: https://www.missingkids.org/poster/NCMC/2110920/1
+- Fires and traffic (new)
+  - Small electrical fire at Toledo Pet Farm, 1400 block of Baronial Plaza Dr., about 9 p.m. Thursday; all pets rescued, no injuries (13abc).
+  - Crash involving a semi at Detroit Ave and Phillips Ave Friday morning; WTOL headline says the crash closed North Detroit Avenue at Phillips. Details limited.
+  - Source: https://www.13abc.com/2026/12/18/no-injuries-reported-after-electrical-fire-toledo-dog-grooming-business/ ; https://www.13abc.com/2026/12/18/first-responders-scene-semi-crash-detroit-phillips/
+- Roadwork (ongoing): Craig Memorial Bridge was closed after a Dec 12 hit-and-run damaged a gate motor; ODOT hoped to reopen by Wednesday, Dec 16. I could not verify whether it has reopened. Detours: MLK Jr. Bridge or I-280 Skyway.
+  - Source: https://www.toledoblade.com/local/transportation/2026/12/14/craig-memorial-bridge-remain-raised-pending-gate-motor-repair/stories/20261214089
+- Electric rate proposal (ongoing): residents and city leaders spoke against FirstEnergy's proposed rate increase at the final public hearing in Toledo.
+  - Source: https://www.wtol.com/article/news/local/im-tired-of-having-to-struggle-neighbors-city-leaders-speak-out-against-firstenergys-proposed-rate-increase-at-final-public-hearing-in-toledo/512-9daa012f-3b98-4711-8783-c489d0d19b0c
+- DUI checkpoints: no officially announced OVI checkpoint for the coming days was verified today. Yesterday's routine cited a WTOL checkpoint article whose date I could not confirm (WTOL pages would not load).
+  - Source: https://wtol.com/article/news/local/ovi-checkpoint-lucas-county-weekend/512-18152a66-5202-4f2d-bea9-9c37d78094b8
+- Recall checklist
+  - Food and beverages (FDA/USDA):
+    - Rize of Hope chocolate bars (Caramel Crunch, Cookies and Cream, Shortcake Dream), recalled Dec 16 for undeclared milk and soy; Shortcake Dream and Cookies and Cream also undeclared wheat. Sold via American Cash and Carry and the Rize website. Lot codes: Caramel Crunch 368762, 586489; Cookies and Cream 032643, 365110; Shortcake Dream 144911, 143677. What to do: do not eat if allergic; keep packaging and contact Rize at 213-373-0395. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy
+    - Ayyub Natural Organic Apricots with Pits, 1 lb bags, expiration 24/12/2026: undeclared sulfites; distributed nationwide. (Company announced Sept 11; FDA posted Dec 16.) Return for refund; (718) 257-0559. Source: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits
+    - Not relevant to Toledo: Flowers Foods bread recall (aluminum fragments) was distributed only to Northeast/Mid-Atlantic states; Amy's Tofu Scramble Wrap recall did not list Ohio; Churn Anchovy & Lemon Butter notice (carried earlier) lists a Spanish Fork, Utah Costco warehouse only.
+    - USDA FSIS site could not be loaded today; no new FSIS recall affecting Ohio was found in news searches. An ABC News "1.6 million pounds of meat" story that resurfaced is from October (Kayem Foods).
+    - Source list: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts ; https://www.fsis.usda.gov/recalls
+  - Medications and supplements (FDA): no new recall since Dec 8 (Gland Pharma phytonadione ampuls). Source: https://www.fda.gov/drugs/drug-safety-and-availability/drug-recalls
+  - Children's toys and products (CPSC), posted Dec 17:
+    - Vuly Play Max 2.1 swing sets and Quest 2.1 monkey bar playsets (swing seats): seats can detach (fall hazard); about 9,236 in U.S. Stop using the swing seats; free replacement seat. Source: https://www.cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+    - LiCB button cell and coin batteries (expanded recall): not in child-resistant packaging; ingestion hazard. Stop using, keep away from children, full refund. Source: https://www.cpsc.gov/Recalls
+    - OuMuaMua Luau Tiki Bar Banners with LED Light Strips (There For You): coin batteries easy for children to reach; sold on Amazon. Stop using; refund. Source: https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries
+    - Arbor Scientific digital timers and calipers: button batteries accessible to children. Replacement offered. Source: https://www.cpsc.gov/Recalls
+    - CPSC warnings: Cozycubbyco refrigerator magnets (magnet ingestion); OurFunToys and Anrli youth ATVs (crash hazards). Stop using.
+  - Car seats and strollers (NHTSA/CPSC): no new recall found.
+  - Electronics with battery or fire risk (CPSC): CLAM Outdoors rechargeable hand warmers, about 3,000; lithium-ion battery can overheat and ignite. Stop using; refund or $50 credit. Source: https://www.cpsc.gov/Recalls
+  - Household appliances (CPSC, Dec 17): CompoCloset S1 Dry Flush toilets, battery fire risk below freezing. Also posted: Bashert mattresses (flammability) and Forney pressure washer hoses. Source: https://www.cpsc.gov/Recalls
+  - Clothing (section 22): Preppy Goose Children's Pajama Sets (CPSC, Dec 17): satin pajama sets, sizes 6/6X to 14/16, prints Disco Cherries, Santa Hats, Christmas Cookies, Nutcracker, Christmas Smiley; labels show RN# 133939, LOT # FW25PJ. Fail children's sleepwear flammability standard (burn risk). Sold at boutiques and online (Limeapple.com, Maisonette, Nordstrom) Sept 2025-Jan 2026, about $62; about 831 units. Stop using; full refund or $62 store credit. Source: https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear
+  - Workflow check: the workflow's Dec 17 recall list named real CPSC Dec 17 items (Vuly, CLAM, Bashert, Cozycubbyco, OurFunToys, DEWALT saw blades) but gave no identification or remedy details and mixed categories.
+
+EMERGING TECH WATCH
+- Geoengineering (ongoing): NASA repository released a modeling preprint (Dec 17) finding that stratospheric aerosol particle size (0.1-0.4 micrometer radius) changes where injected material would accumulate. Ohio HB 290 (Atmosphere Protection Act, would ban solar radiation modification and cloud seeding) shows no new action found. No Ohio/Michigan deployment found.
+  - Source: https://newspaceeconomy.ca/2026/12/17/stratospheric-aerosols-particle-size-tropical-transport/ ; https://www.ohiosenate.gov/legislation/136/hb290
+- 6G (updated): FCC voted Dec 17 on a proposal to auction 275 MHz in the 7 GHz band (7125-7400 MHz) for full-power licensed use, described as supporting data-heavy 6G uses. It is a proposal open for comment, not an auction date.
+  - Source: https://www.fcc.gov/December2026
+- Smart dust: no significant development found.
+
+ALL CLEAR / NO CHANGE
+- Maumee River: no new spill, overflow, fish kill or advisory found. Toledo Harbor dredging reported completed Dec 12.
+- Lake Erie: no new notice found; bloom season over. NWS: western basin water levels may fall near or below safe-navigation levels Sunday because of strong west winds (possible Low Water Advisory, marine).
+- Air: no smoke, ozone or air-quality notice found. AirNow readings did not load today, so AQI was not verified. No outdoor mold count published.
+- Fog: no Dense Fog Advisory for Ohio or southeast Michigan. NWS Cleveland (6:31 a.m. EST): scattered lake-effect snow showers today into tonight; low stratus and mist this morning with mixed IFR/MVFR ceilings, improving through the evening; Toledo forecast mostly cloudy, high near 35, low around 25. Toledo airport reported light snow with visibility about 7-8 miles at 7:50 a.m. The Betco release was indoors/limited and officials said it was not a public threat; the TARTA spill is not a plume. No active plume, so no fog/inversion trapping concern.
+- Water/boil advisories, water main breaks, gas leaks (a NewsBreak scanner post mentioned a Sylvania Dollar Tree gas leak Dec 17; not confirmed by any official or news source), rail, kids/Poison Control 1-800-222-1222, invasive species, lawsuits (no new Toledo-area claim deadline verified), protests, AMBER alerts: nothing new found.
+
+SKY
+- Tonight: mostly cloudy, so viewing may be limited. The waxing gibbous Moon is high in the south by 7 p.m. with Saturn to its lower right (Astronomy magazine). Saturn is visible in the evening; Venus rises about 4 a.m., Jupiter and Mars late evening. Coming up: winter solstice Monday, Dec 21, 3:50 p.m. ET; full "Cold Moon" Dec 23, 8:28 p.m.; Ursid meteor shower peaks the night of Dec 22-23 (moonlight will interfere). NOAA expects at most minor (G1) geomagnetic activity, below the Kp 6 aurora threshold.
+- Note: yesterday's routine said a "thin crescent Moon" near Saturn; the Moon was at first quarter on Dec 17, so that was wrong.
+- Source: https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026/ ; https://www.timeanddate.com/astronomy/night/@5174035 ; https://www.timeanddate.com/astronomy/meteor-shower/ursids.html ; https://www.timeanddate.com/calendar/december-solstice.html
+
+Full file: https://github.com/coattails-droid/toledo-safety-digest/blob/main/routine-digest-2026-12-18.txt
