@@ -1,0 +1,56 @@
+Toledo Daily Digest + Emerging Tech Watch - Sunday, December 20, 2026
+
+**SUMMARY**
+One important correction leads this Sunday: there is no new MC Tank chemical release and no evacuation in north Toledo. Yesterday's digest mistakenly described the October incident as a December 16-17 release; the facility resumed operating November 9 and lawsuits over October are what remain. The item that does need attention is measles — the Toledo-Lucas County Health Department is still asking anyone who was in the ProMedica Toledo Hospital ER entrance or waiting area Wednesday, December 16, from 5:50 to 8 p.m. to complete its exposure survey, while stressing this is not an ongoing community exposure risk. TARTA's Ottawa River diesel cleanup continues under Ohio EPA on the December 17 briefing's numbers, and a nationwide GoMacro bar recall is worth a pantry check. Items marked (ongoing) are carried from prior digests; the measles, MC Tank, and TARTA items were checked against their sources this morning. Lot codes and full details are below.
+
+**MEASLES (top priority; statewide active)**
+- Lucas County / Toledo (ongoing; health department notice from Friday)
+  - The confirmed case involves a person traveling from another state. The only possible exposure was the ProMedica Toledo Hospital emergency room entrance and waiting area on Wednesday, December 16, 5:50 p.m. to 8 p.m. The health department says plainly this is not an ongoing exposure risk to the community.
+  - Symptoms typically appear 7 to 21 days after exposure, so that window runs into the first week of January. Early signs are high fever, cough, runny nose, and red, watery eyes, with a rash a few days later.
+  - What to do: If you were there in that window, complete the department's online exposure survey. Call your provider before going in if symptoms start, and confirm your MMR status. Questions: Toledo-Lucas County Health Department, 419-213-4100.
+  - Source: https://lucascountyhealth.com/health-department-investigating-confirmed-measles-case/
+- Ohio statewide (ongoing; latest ODH update December 17)
+  - ODH reported 560 cases in 38 of 88 counties for 2026, up 65 in a week, with Hardin, Logan, Noble, and Richland reporting their first cases that week. Wayne County leads at 87, and it is also where an unvaccinated 17-year-old died — Ohio's first measles death in more than 40 years.
+  - What to do: Same as above — check vaccination records for the whole household before holiday travel and gatherings.
+  - Source: https://www.mansfieldnewsjournal.com/story/news/local/2026/12/18/measles-case-confirmed-richland-county/93293343007/
+
+**NEEDS ATTENTION**
+- MC Tank Transport — correction (October incident; no new release)
+  - To be clear: the glycidyl methacrylate leak, the one-mile evacuation, and the three-mile shelter-in-place all happened in October, beginning October 20, and all orders were lifted that week. 13abc reported December 10 that the company resumed operating November 9, is cooperating with agencies on the October incident, and faces multiple pending class action lawsuits. The December reporting on the facility covers the reopening and the lawsuits, not a new release.
+  - What to do: Nothing today. If you were affected in October, the live threads are the lawsuits and agency follow-up, not an emergency.
+  - Source: https://gray-wtvg-prod.cdn.arcpublishing.com/2026/12/10/mc-tank-transport-reopens-months-after-october-chemical-leak-toledo/?outputType=apps
+- Ottawa River / TARTA diesel spill (ongoing; latest briefing December 17)
+  - Ohio EPA now supervises the cleanup after the U.S. EPA left the site December 13, and TARTA expects the job to cost millions. Crews have collected about 626,000 gallons of oil-and-water mix on TARTA's site and about 675,000 gallons from the river — mostly stormwater and river water, not pure diesel — plus 867 cubic yards of soil. Six of seven river booms are out, one stays near the sewer outfall, work on the river itself has ended, and tanks 3 and 4 are slated for removal in the coming weeks. The spill is still under investigation; how tanks 1 and 2 failed won't be known until excavation shows it.
+  - What to do: Avoid the affected stretch, and watch for TARTA's next update, expected within a week or so of its December 17 briefing.
+  - Sources: https://www.toledobuzz.com/2026/12/18/ohio-epa-takes-over-tartas-ottawa-river-cleanup-and-its-expected-to-cost-millions/ ; https://freightwire.news/content/2388788 ; https://response.epa.gov/site/site_profile.aspx?site_id=17518
+
+**WORTH KNOWING (TOLEDO)**
+- Water shutoff warnings change January 4 (new this week)
+  - Starting the week of January 4, the Department of Public Utilities will no longer leave a door tag one week before a water disconnection. The final notice will instead go in eligible customers' water bills, and crews will work one ZIP code at a time. Planned water and sewer rate increases land on bills starting January 1; the trash fee increase is pushed to April 1, 2027.
+  - What to do: Read the bill itself, especially in January. If a balance is past due, ask about a payment plan before a final notice arrives — DPU customer service is 419-245-1800, and the city lists payment plans and assistance programs.
+  - Sources: https://www.wbcl.org/news/toledo-announces-utility-changes-taking-effect-jan.-1 ; https://www.toledobuzz.com/2026/12/19/toledo-is-ending-the-door-tag-that-warned-you-before-a-water-shutoff/ ; https://toledo.oh.gov/residents/water/customer-service/water-service-disruptions
+- GoMacro Cherries + Berries recall (nationwide; check the pantry)
+  - GoMacro recalled four lots of Cherries + Berries MacroBar (2 oz, UPC 181945000826: lots 7099, 1163, 7130, 7146) and five lots of Breakfast Variety Packs (UPC 853555006382: lots 7148-7152) because the bars may contain cherry pits or pit fragments, a choking and dental-injury risk. They were sold nationwide and on GoMacro.com starting August 12.
+  - What to do: Don't eat a matching bar. Discard it or return it for a full refund.
+  - Source: https://gsmglobalnews.com/article/d20261218-gap1912-gomacro1.html
+- North Toledo standoff (resolved Friday night)
+  - The standoff in the 2500 block of North Erie Street ended late Friday with one person in custody after chemical agents were used,; the area had been evacuated as a precaution during the standoff.
+  - Source: https://www.toledobuzz.com/2026/12/19/north-toledo-was-evacuated-friday-night-and-the-whole-country-watched-it-end/
+- Missing persons (ongoing)
+  - Sarah Rayford, 17, missing from Toledo since November 29, 2026 (NCMEC case 2110920). Contact Toledo Police (419) 255-8443 or NCMEC 1-800-843-5678. (Carried from prior digests; not re-checked this morning.)
+- Carried items (from prior digests, not re-checked this morning): Anthony Wayne Bridge crashes (December 8); city and Lucas County budget items; roadwork on the Turnpike, I-75, and in Walbridge; prior Toyota and national recalls. One recall note I did check: an organicgirl salad recall announced December 19 covers six states, and Ohio isn't one of them.
+
+**EMERGING TECH WATCH**
+- Geoengineering, smart dust, 6G cellular (carried)
+  - Yesterday's digest reported no new confirmed developments or Ohio/Michigan deployments, research and filings only. I didn't re-check these topics this morning, so treat that as carried rather than fresh.
+
+**ALL CLEAR / NO CHANGE**
+- Weather and air: Mostly cloudy and about 37 degrees this morning, heading for a high near 45 with a small chance of afternoon rain, then partly cloudy tonight. A Small Craft Advisory runs until Monday 4 p.m. — that's a lake concern, not a street one. Air quality is moderate, AQI 53, with PM2.5 the main pollutant. Source: https://weather.com/us/oh/city/toledo/hourbyhour
+- Lake Erie (carried): The 2026 algal bloom season has ended, rated moderate (SI 3.4) in NOAA's seasonal assessment, with no toxins at key sites late in the season. Source: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/
+- Maumee River and harbor (carried from prior digests, not re-checked this morning): Toledo Harbor dredging finished December 12, ahead of schedule, and the Swan Creek E. coli advisory was still posted as of yesterday's digest.
+- Hazmat, gas leaks, rail, water mains and sewers, water and crops, invasive species, kids and poison control, clothing recalls: yesterday's digest reported these quiet beyond the carried items; I didn't re-check them this morning.
+
+**SKY**
+- The moon is a waxing gibbous, rising this afternoon and up most of the night, which will wash out fainter stars. The forecast has clouds thinning to partly cloudy this evening, so there may be a decent window after dark. (Aurora and eclipse calendars weren't checked this morning.) Source: https://weather.com/us/oh/city/toledo/hourbyhour
+
+(Interim Muse-written coverage while Calvin's Grok bots are lapsed; carried details and prior sources remain in digest-2026-12-19.txt, with the MC Tank correction above superseding yesterday's wording.)
