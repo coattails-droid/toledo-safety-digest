@@ -1,0 +1,92 @@
+Toledo Daily Digest + Emerging Tech Watch - Tuesday, December 22, 2026
+
+**SUMMARY**
+Lead with what changed today: one man is dead and another is hospitalized after an early-morning shooting in west Toledo, in the 1700 block of Brussels Street just before 3 a.m. — police had not released the dead man's name or said whether the second man was shot as of this morning's reporting. The practical planner is still the weather: partly sunny and in the mid-50s today, then rain near-certain Wednesday with highs around 60 and gusts up to 40 mph, much colder and windy Thursday into a Christmas Day in the lower 30s. On measles, there is no new Lucas County announcement and no new ODH statewide count since December 17 (560 cases); the ProMedica Toledo Hospital ER exposure watch from December 16 opens tomorrow, December 23, and runs to January 6. Two new FDA recall notices landed December 21 (Klein's Naturals chocolate lentils, undeclared milk; Anker eufy Smart Sock sensor cover, choking hazard). Items marked (ongoing)/(updated) are carried forward; where I re-checked a source this morning, I say so.
+
+**MEASLES (top priority; statewide active)**
+- Lucas County / Toledo (ongoing; no new announcement since December 21 digest)
+  - The confirmed case involves a person traveling from another state. The only possible exposure was the ProMedica Toledo Hospital emergency room entrance and waiting area on Wednesday, December 16, from 5:50 to 8 p.m. The Toledo-Lucas County Health Department says this is not an ongoing exposure risk to the community.
+  - Symptoms typically appear 7 to 21 days after exposure, which for that evening means December 23 through January 6, 2027 — the watch window opens tomorrow. Early signs are high fever, cough, runny nose, and red, watery eyes, with a rash a few days later.
+  - What to do: If you were there in that window, complete the department's online exposure survey. Call your provider before going in if symptoms start, and confirm your MMR status. Questions: Toledo-Lucas County Health Department, 419-213-4100.
+  - Source: https://lucascountyhealth.com/health-department-investigating-confirmed-measles-case/
+- Ohio statewide (ongoing; latest ODH count still December 17; updated reporting December 22)
+  - ODH's latest count remains 560 cases in 38 of 88 counties for 2026, up 65 in the week to December 17, with Wayne County leading at 87 and also where an unvaccinated 17-year-old died — Ohio's first measles death in more than 40 years. No newer ODH total was published by this morning.
+  - New reporting today: central Ohio hospital systems (OhioHealth, Nationwide Children's, Ohio State Wexner) told the Columbus Dispatch they have added extra measles screening for patients, visitors, and caregivers as cases surge, and the Dispatch notes a single western Ohio case is believed to have spread in 16 places across five counties. That is hospital-precaution news, not a new Toledo exposure site.
+  - What to do: Check vaccination records for the whole household before holiday travel and gatherings. Two doses of MMR are 97% effective, per ODH as quoted in the Dispatch.
+  - Sources: https://www.dispatch.com/story/news/healthcare/2026/12/22/columbus-hospitals-screening-for-measles-after-death-ohio-case-surge/92960660007/
+- Lenawee County, Michigan (ongoing; confirmed December 18; just across the state line)
+  - The Michigan Department of Health and Human Services and the Lenawee County Health Department confirmed a case in a county resident on December 18. No public exposure sites have been identified.
+  - What to do: Nothing specific unless an exposure site is named. Lenawee's measles information line is 517-264-4501.
+  - Source: http://www.lenawee.mi.us/m/newsflash/Home/Detail/3095
+
+**NEEDS ATTENTION**
+- West Toledo shooting, Brussels Street (new today; developing)
+  - Police responded to a reported shooting just before 3 a.m. Tuesday in the 1700 block of Brussels Street in west Toledo, near Jackman Road and Matlock Street, according to Toledo police via WTOL 11. Officers found a man lying in the street; he was pronounced dead at the scene. Police then found a second man on Berkshire Street, about a block away, and emergency crews took him to a hospital with injuries that had not been identified in that report.
+  - Police had not confirmed whether the second man was shot, but investigators believe the two scenes are connected. Brussels Street was taped off while police investigated, and the dead man's identity had not been released.
+  - What to do: Avoid the taped-off block while the investigation is active. Anyone with information should contact Toledo Police.
+  - Source: https://www.toledobuzz.com/2026/12/22/3-a-m-on-brussels-street-one-man-dead-another-hospitalized-in-west-toledo/
+- Wednesday rain and wind, then a cold, windy Christmas (updated; NWS Cleveland, issued 6:17 p.m. Monday and overnight discussion)
+  - Today: partly sunny, warmer, highs in the mid-50s, south winds 10 to 15 mph gusting to 25. Tonight: mostly cloudy, lows in the mid-40s, chance of rain after midnight (50%).
+  - Wednesday: rain, chance near 100%, highs around 60 — NWS notes Toledo's December 23 record of 63 could be tied or broken — with south winds 15 to 20 mph gusting to 40, and a half inch to an inch of rain expected. Wednesday night: rain mainly in the evening, breezy and much cooler, lows in the lower 30s, gusts up to 45 mph.
+  - Thursday: partly sunny then mostly cloudy, breezy and much colder, highs in the mid-30s, with wind chills in the teens to 20s. Christmas Day: highs near 30, wind chills holding in the teens. NWS also flags possible prolonged gale-force winds on Lake Erie Thursday into Friday, which may bring low water in the western basin.
+  - What to do: Wednesday is still the bad travel day of the week. Secure anything loose outside before Wednesday's gusts, and expect a sharp temperature drop Wednesday night into Thursday.
+  - Sources: https://kamala.cod.edu/oh/latest.fpus51.KCLE.html ; https://flyownnav.com/airports/KTOL
+- Southbound I-75 ramp to southbound I-280 lane closure (ongoing; ends Wednesday afternoon)
+  - The right-lane closure on the southbound I-75 exit ramp to southbound I-280 (Exit 208) for barrier wall repairs, which began at 4 a.m. Monday, runs until Wednesday afternoon. All work is weather dependent, and Wednesday's rain may affect it.
+  - The northbound I-75 to northbound I-475 ramp closure in Perrysburg was Monday night only (8 p.m. to midnight) and is done.
+  - What to do: Expect the I-280 ramp to be tight through Wednesday afternoon.
+  - Source: https://www.i75exitguide.com/roadnews/i-75-ramp-closures-detours-in-ohio-december-20-thru-23/
+
+**WORTH KNOWING (TOLEDO)**
+- Man shot after a party at a south Toledo Airbnb (reported this morning; brief report only)
+  - A man ran to a nearby home on Toronto Avenue asking for help after a shooting following a party at a south Toledo Airbnb, WTOL 11 reported in a brief summarized this morning. No arrests have been made. I could not reach fuller details this morning, so treat this as a short police report, not a complete account.
+  - Source: https://419tol.com/news/police-man-shot-after-party-at-south-toledo-airbnb-0f5b4de337bf
+- Ottawa River / TARTA diesel spill (updated from state records reporting December 20; no newer agency briefing)
+  - Records reporting published December 20, drawing on the Ohio Bureau of Underground Storage Tank Regulations file for TARTA's Central Avenue garage, adds detail the December 17 briefing did not: the state release file codes the original release as an overfill during a November 25 delivery, both 10,000-gallon tanks later failed a tightness test, and state staff were on site December 17 for removal of those two tanks, which Ohio EPA confirmed were out of the ground.
+  - The same reporting says a December 14 boring drilled for the cleanup struck the underground product line serving the two 20,000-gallon tanks, releasing at least 4,000 gallons of diesel, opened by the state as a separate release; those two 20,000-gallon tanks were scheduled to come out of the ground Monday, December 21. I found no confirmation this morning that the December 21 removal happened as scheduled.
+  - Carried totals still stand: about 626,000 gallons of oil-and-water mix collected on site and about 675,000 gallons off site (mostly stormwater and river water), 867 cubic yards of soil, six of seven booms removed with one remaining near the sewer outfall, work on the river itself ended, Ohio EPA supervising after the U.S. EPA left December 13, and TARTA expecting the cleanup to cost millions.
+  - What to do: Avoid the affected stretch, and watch for TARTA's next update.
+  - Sources: https://jnewsnetwork.com/2026/12/20/ohio-epa-takes-over-the-ottawa-river-cleanup-at-1-3-million-gallons/ ; https://response.epa.gov/site/site_profile.aspx?site_id=17518
+- Water shutoff warnings change January 4 (ongoing; worth repeating before the holidays)
+  - Starting the week of January 4, the Department of Public Utilities will no longer leave a door tag one week before a water disconnection. The final notice will instead go in eligible customers' water bills, and crews will work one ZIP code at a time. Planned water and sewer rate increases land on bills starting January 1; the trash fee increase is pushed to April 1, 2027.
+  - What to do: Read the bill itself, especially in January. If a balance is past due, ask about a payment plan before a final notice arrives — DPU customer service is 419-245-1800.
+  - Sources: https://www.wbcl.org/news/toledo-announces-utility-changes-taking-effect-jan.-1 ; https://toledo.oh.gov/residents/water/customer-service/water-service-disruptions
+- Harvest Lane work (ongoing since the week of December 14)
+  - Water main replacement ahead of a full rebuild of Harvest Lane between Laskey and Alexis roads, along with Quast Lane, has Harvest closed to through traffic, with one-way northbound access maintained for residents and school traffic. Reconstruction of the streets themselves starts in the spring.
+  - What to do: Talmadge or Secor remain the through routes on that side of town.
+  - Source: https://419tol.com/news/road-warrior-harvest-lane-work-starts-backups-persist-for-holiday-exhibit-dc904bc5b608
+- Recalls (updated; two new FDA notices December 21)
+  - Food and beverages (new): Klein's Naturals recalled its Chocolate Lentil line on December 21 because it may contain traces of undeclared milk, after an allergen-sensitive consumer reported a reaction. Products include Chocolate Lentils, Chocolate Mini Lentils, Mint Chocolate Lentils, and Mini Mint Chocolate Lentils in 6/10 oz retail packs and bulk #44 lines, distributed through kosher grocery retailers. If milk allergy is in the house, do not eat a matching product; questions to info@kleinsnaturals.com. Carried: GoMacro Cherries + Berries MacroBar lots (possible cherry pits) still stand. The organicgirl Baby Spring Mix (possible Listeria; CA, WA, OR, IA, ID, PA only) and Raley's Fruit Cocktail (elevated lead; CA/NV only) recalls still do not include Ohio in their distribution.
+  - Children's products (new): Anker eufy voluntarily recalled select batches of the T8340 Smart Sock (sold January 2023 through September 2026; U.S. sales ended June 2026) — an adhesive defect can let the sensor's top cover detach, a choking hazard. The FDA published the notice December 21. If your device is included, you can request a gift card or a full refund via eufy's recall form. Carried: Vuly Play swing seats (detach risk) and Preppy Goose children's pajama sets (flammability) from December 17, and the CPSC warning on Yellowfish refrigerator magnets, still stand.
+  - Toyota (ongoing): The Takata recall covering 314,029 older Toyota and Lexus vehicles — including 2003-2008 Corolla, 2016-2017 4Runner, 2005-2006 Tundra, 2005-2007 Sequoia, and certain Lexus models — has owner letters expected to start December 28. Dealers replace the front passenger inflator or the whole air bag assembly free. Check the VIN at nhtsa.gov/recalls or toyota.com/recall (NHTSA campaign 26V748).
+  - Quiet categories this morning beyond the above: medications and supplements, car seats and strollers, electronics with battery or fire risk beyond the eufy notice, household appliances, and clothing beyond the carried pajama sets showed no new Toledo-relevant notices in the December 21 FDA listings I checked.
+  - Sources: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils ; https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340 ; https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+- DUI checkpoints and protests
+  - I found no officially announced Lucas or Wood County OVI checkpoint for the coming week, and no announced Toledo protest or march that would close roads. I will list a checkpoint only when an agency announces it.
+- Missing persons (ongoing; re-checked this morning)
+  - Sarah Rayford, 17, missing from Toledo since November 29, 2026, is still listed under NCMEC case 2110920. Contact Toledo Police at (419) 255-8443 or NCMEC at 1-800-843-5678.
+  - Source: https://missing-usa.com/news/4262/sarah-rayford-oh
+- MC Tank Transport (no change; October incident)
+  - The glycidyl methacrylate leak, the one-mile evacuation, and the three-mile shelter-in-place all happened in October, beginning October 20, and all orders were lifted that week. The company resumed operating November 9 and faces multiple pending class action lawsuits over October. There is no new December release.
+  - Source: https://response.epa.gov/ToledoGMARelease
+- Carried items (from prior digests, not re-checked this morning): Anthony Wayne Bridge crashes (December 8); city and Lucas County budget items; Ohio Turnpike Maumee River bridge lane closings and other long-running roadwork beyond the I-75/I-280 ramp and Harvest Lane above; the December 19 Fulkerson Jewelers robbery with no suspect identified in the last report.
+
+**EMERGING TECH WATCH**
+- 6G cellular (updated; standards groundwork, nothing local)
+  - The ITU's Study Group 5 approved three technical reports setting the performance, evaluation, and submission groundwork for future IMT-2030 (6G) networks, according to an ITU source dated December 18 and reported December 22. Candidate radio-interface proposals are due from February 2027, with final specifications expected by 2030. That is standards groundwork, not a launch, and nothing in it involves a Toledo, Ohio, or Michigan deployment.
+  - Source: https://auwire.com.au/news/27a8d841-fc90-4b59-9802-df3cd0ca746a
+- Geoengineering and smart dust (no confirmed change)
+  - I found no new confirmed field trial, deployment, bill, or agency action in the last 24 to 48 hours, and nothing specific to Ohio, Michigan, or the Great Lakes.
+
+**ALL CLEAR / NO CHANGE**
+- Weather and fog: Partly sunny today, highs in the mid-50s, no Dense Fog Advisory in the NWS Lucas County forecast and no active alerts for Toledo this morning. Wednesday's rain and gusts are in Needs Attention above. Source: https://kamala.cod.edu/oh/latest.fpus51.KCLE.html
+- Air: Moderate this morning, AQI 52, with PM2.5 the main pollutant, from AirNow monitoring as reported this morning. No smoke, ozone, or refinery-flaring notices found, and no outdoor mold count is published for Toledo in winter. Source: https://goodairapp.com/air-quality/usa/toledo-oh/
+- Lake Erie: The 2026 algal bloom season has ended, rated moderate (SI 3.4) in NOAA's seasonal assessment, with no toxins at key sites late in the season. NWS flags possible gale-force winds Thursday into Friday that may bring low water in the western basin — see Needs Attention. No new western-basin EPA notice found this morning. Source: https://coastalscience.noaa.gov/news/2026-lake-erie-harmful-algal-bloom-seasonal-assessment/
+- Maumee River and harbor (carried): Toledo Harbor dredging finished December 12, ahead of schedule, and the Swan Creek E. coli advisory was still posted as of the December 19 digest. No new spill, sewage, fish-kill, or algae notice found this morning.
+- Hazmat, gas leaks, rail, water mains and sewers, water and crops, invasive species, kids and poison control: nothing new found in this morning's searches beyond the items above. That is a search result, not a guarantee — quiet days sometimes just mean nobody has published yet.
+
+**SKY**
+- The Ursid meteor shower peaks today. EarthSky puts the estimated peak at about 22:00 UTC (5 p.m. ET) on December 22, with the shower active December 17 to 26 and radiating from near Kochab in the Little Dipper. The catch is moonlight: a full moon crests at 1:28 UTC December 24 (8:28 p.m. ET Wednesday, the Cold Moon), so tonight's bright waxing gibbous moon will wash out all but the brightest Ursids. Best chance is a dark, rural spot with the moon behind a building or tree, looking north; Toledo's partly sunny day gives way to mostly cloudy skies tonight, which may limit viewing further.
+- Sources: https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/ ; https://www.cnn.com/2026/12/21/science/ursids-cold-moon-2026?cid=external-feeds_iluminar_meta
+
+(Interim Muse-written coverage while Calvin's Grok bots are lapsed; carried details and prior sources remain in digest-2026-12-21.txt and earlier files. Sourcing gaps, stated plainly: the Brussels Street shooting and the south Toledo Airbnb shooting both rest on summaries of WTOL 11 reporting this morning, because I could not reach a fuller follow-up before filing; the TARTA tank-removal schedule for December 21 is reported from state records via December 20 records reporting, with no confirmation this morning that it happened as scheduled.)
